@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:45:24.404310+00:00",
+  "updated": "2026-11-28T13:55:25.373078+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -14,7 +14,7 @@
     "decoded_moneycontrol_urls": 18,
     "unresolved_google_links": 0,
     "article_fetch_failures": 0,
-    "excluded_rss_old": 87,
+    "excluded_rss_old": 89,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
