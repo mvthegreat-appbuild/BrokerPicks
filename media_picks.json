@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:37:28.523626+00:00",
+  "updated": "2026-11-28T21:34:44.335059+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -23,16 +23,15 @@
     "https://www.moneycontrol.com/news/business/india-outperforms-emerging-markets-as-fpi-inflows-reach-12-5-billion-14087427.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/sbi-plans-to-raise-msme-loan-limit-10-fold-to-rs-50-crore-by-march-2027-14090606.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/stocks/broader-markets-underperform-kaynes-tech-inox-wind-creditaccess-kec-international-down-10-15-14086394.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-bank-nifty-extend-their-rally-amid-bullish-momentum-on-f-o-expiry-day-14086773.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/can-underperform-at-much-lower-aum-also-ppfas-rajeev-thakkar-on-a-rough-patch-fund-size-and-missed-calls-14087193.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
+    "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-bank-nifty-extend-their-rally-amid-bullish-momentum-on-f-o-expiry-day-14086773.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 17,
-    "decoded_moneycontrol_urls": 17,
+    "rss_unique_recent_articles": 16,
+    "decoded_moneycontrol_urls": 16,
     "unresolved_google_links": 0,
-    "article_fetch_failures": 17,
-    "excluded_rss_old": 89,
+    "article_fetch_failures": 16,
+    "excluded_rss_old": 91,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
