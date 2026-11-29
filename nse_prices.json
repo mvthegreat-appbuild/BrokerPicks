@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:47:38.986764+00:00",
+  "updated": "2026-11-29T03:41:45.792911+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -34,18 +34,6 @@
       "high": null,
       "low": null,
       "volume": 4777153,
-      "timestamp": "2026-11-27 16:00:28",
-      "status": "success"
-    },
-    "DIXON": {
-      "name": "Dixon",
-      "cmp": 13138.0,
-      "change": 420.0,
-      "change_percent": 3.3,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 412746,
       "timestamp": "2026-11-27 16:00:28",
       "status": "success"
     },
@@ -147,6 +135,11 @@
       "volume": 43802173,
       "timestamp": "2026-11-27 16:00:28",
       "status": "success"
+    },
+    "TATA TECHNOLOGIES": {
+      "name": "Tata Technologies",
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "TECH MAHINDRA": {
       "name": "Tech Mahindra",
