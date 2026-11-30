@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:45:09.977673+00:00",
+  "updated": "2026-11-30T03:47:16.215121+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -10,15 +10,8 @@
     },
     "CDSL": {
       "name": "CDSL",
-      "cmp": 1453.0,
-      "change": 12.0,
-      "change_percent": 0.83,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 3413886,
-      "timestamp": "2026-11-27 16:00:28",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "CEAT": {
       "name": "CEAT",
@@ -27,91 +20,118 @@
     },
     "CIPLA": {
       "name": "Cipla",
-      "cmp": 1439.9,
-      "change": -10.1,
-      "change_percent": -0.7,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 1003806,
-      "timestamp": "2026-11-27 16:00:28",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "COFORGE": {
       "name": "Coforge",
-      "cmp": 2071.0,
-      "change": 71.0,
-      "change_percent": 3.55,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 4777153,
-      "timestamp": "2026-11-27 16:00:28",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "HINDUSTAN PETROLEUM": {
+      "name": "Hindustan Petroleum",
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "HINDUSTAN UNILEVER": {
       "name": "Hindustan Unilever",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "INDIGO": {
-      "name": "IndiGo",
-      "cmp": 5659.6,
-      "change": 34.6,
-      "change_percent": 0.62,
+    "ICICIBANK": {
+      "name": "ICICI Bank",
+      "cmp": 1621.6,
+      "change": 25.7,
+      "change_percent": 1.61,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 863174,
-      "timestamp": "2026-11-27 16:00:28",
+      "volume": 835398,
+      "timestamp": "2026-11-30 09:16:26",
+      "status": "success"
+    },
+    "INDIGO": {
+      "name": "IndiGo",
+      "cmp": 5575.3,
+      "change": -67.7,
+      "change_percent": -1.2,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 22562,
+      "timestamp": "2026-11-30 09:16:26",
       "status": "success"
     },
     "LENSKART": {
       "name": "Lenskart",
-      "cmp": 717.5,
-      "change": 0.7,
-      "change_percent": 0.1,
+      "cmp": 733.6,
+      "change": 10.35,
+      "change_percent": 1.44,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 2082428,
-      "timestamp": "2026-11-27 16:00:28",
+      "volume": 228597,
+      "timestamp": "2026-11-30 09:16:26",
+      "status": "success"
+    },
+    "M&M": {
+      "name": "Mahindra & Mahindra",
+      "cmp": 3488.0,
+      "change": 35.0,
+      "change_percent": 1.01,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 49890,
+      "timestamp": "2026-11-30 09:16:26",
       "status": "success"
     },
     "POLYCAB": {
       "name": "Polycab",
-      "cmp": 7429.0,
-      "change": 79.0,
-      "change_percent": 1.07,
+      "cmp": 7510.5,
+      "change": 88.0,
+      "change_percent": 1.18,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 507320,
-      "timestamp": "2026-11-27 16:00:28",
+      "volume": 4230,
+      "timestamp": "2026-11-30 09:16:26",
       "status": "success"
     },
     "PRESTIGE": {
       "name": "Prestige Estates",
-      "cmp": 1796.7,
-      "change": -35.4,
-      "change_percent": -1.93,
+      "cmp": 1820.0,
+      "change": 18.6,
+      "change_percent": 1.04,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1436449,
-      "timestamp": "2026-11-27 16:00:28",
+      "volume": 6375,
+      "timestamp": "2026-11-30 09:16:26",
+      "status": "success"
+    },
+    "SRF": {
+      "name": "SRF",
+      "cmp": 2570.7,
+      "change": 14.1,
+      "change_percent": 0.55,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 7182,
+      "timestamp": "2026-11-30 09:16:26",
       "status": "success"
     },
     "SIEMENS": {
       "name": "Siemens",
-      "cmp": 3595.0,
-      "change": 18.4,
-      "change_percent": 0.51,
+      "cmp": 3644.5,
+      "change": 39.0,
+      "change_percent": 1.08,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 140991,
-      "timestamp": "2026-11-27 16:00:28",
+      "volume": 5828,
+      "timestamp": "2026-11-30 09:16:26",
       "status": "success"
     },
     "STATE BANK OF INDIA": {
@@ -126,14 +146,14 @@
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "cmp": 163.94,
-      "change": 0.4,
-      "change_percent": 0.24,
+      "cmp": 165.28,
+      "change": 0.8,
+      "change_percent": 0.49,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 43802173,
-      "timestamp": "2026-11-27 16:00:28",
+      "volume": 1470711,
+      "timestamp": "2026-11-30 09:16:26",
       "status": "success"
     },
     "TECH MAHINDRA": {
