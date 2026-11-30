@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:24:21.803239+00:00",
+  "updated": "2026-11-30T15:35:34.452850+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -10,11 +10,11 @@
   "errors": {},
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 12,
-    "decoded_moneycontrol_urls": 11,
-    "unresolved_google_links": 1,
+    "rss_unique_recent_articles": 13,
+    "decoded_moneycontrol_urls": 13,
+    "unresolved_google_links": 0,
     "article_fetch_failures": 0,
-    "excluded_rss_old": 95,
+    "excluded_rss_old": 94,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
@@ -28,7 +28,7 @@
     {
       "source": "Moneycontrol",
       "stock": "TCS",
-      "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com",
+      "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com",
       "published_at": "2026-11-27T02:57:26+00:00",
       "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
       "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
@@ -44,7 +44,7 @@
     {
       "source": "Moneycontrol",
       "stock": "State Bank of India",
-      "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com",
+      "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com",
       "published_at": "2026-11-27T02:57:26+00:00",
       "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
       "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
@@ -78,7 +78,7 @@
     {
       "source": "Moneycontrol",
       "stock": "State Bank of India",
-      "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com",
+      "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com",
       "published_at": "2026-11-27T02:57:26+00:00",
       "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
       "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
