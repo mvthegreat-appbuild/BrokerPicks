@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:35:36.521142+00:00",
+  "updated": "2026-11-30T00:46:42.279982+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -11,21 +11,20 @@
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/action-construction-shares-rise-7-as-cabinet-approves-rs-11-000-cr-scheme-to-boost-cie-manufacturing-ecosystem-in-india-14089491.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/sensex-falls-300-pts-from-day-s-high-nifty-below-25-900-key-reasons-behind-market-paring-gains-14089444.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/india-s-best-earnings-quarter-in-nearly-three-years-already-prices-in-a-slower-h2fy27-hsbc-14087179.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/sbi-plans-to-raise-msme-loan-limit-10-fold-to-rs-50-crore-by-march-2027-14090606.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/buy-welspun-living-target-of-rs-320-motilal-oswal-14088444.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/india-outperforms-emerging-markets-as-fpi-inflows-reach-12-5-billion-14087427.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/jefferies-sees-margin-recovery-in-h2-for-diversified-companies-as-input-costs-ease-14087432.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
+    "https://www.moneycontrol.com/news/market-outlook/trade-spotlight-dixon-tech-britannia-lt-infotech-dr-lalescortsfocus_14034161.html%3E/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/author/duhita-thapliyal-PTI/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/company-article/acutaaschemicals/news/AO05": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/company-article/capillary-technologies-india/news/CTI02": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/company-article/pine-labs/news/PLL01": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/news/business/markets/action-construction-shares-rise-7-as-cabinet-approves-rs-11-000-cr-scheme-to-boost-cie-manufacturing-ecosystem-in-india-14089491.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
     "rss_unique_recent_articles": 10,
-    "decoded_moneycontrol_urls": 10,
-    "unresolved_google_links": 0,
-    "article_fetch_failures": 10,
-    "excluded_rss_old": 97,
+    "decoded_moneycontrol_urls": 9,
+    "unresolved_google_links": 1,
+    "article_fetch_failures": 9,
+    "excluded_rss_old": 96,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
