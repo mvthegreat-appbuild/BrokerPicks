@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:02:33.946511+00:00",
+  "updated": "2026-11-30T11:11:27.344536+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -16,8 +16,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 4033681,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 4059420,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "CEAT": {
@@ -33,8 +33,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 3948474,
-      "timestamp": "2026-11-30 15:32:22",
+      "volume": 3948506,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "COFORGE": {
@@ -45,8 +45,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 34580634,
-      "timestamp": "2026-11-30 15:32:22",
+      "volume": 34584171,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "HINDUSTAN PETROLEUM": {
@@ -67,8 +67,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 11678488,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 20966837,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "INDIGO": {
@@ -79,8 +79,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1051161,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 1285205,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "LENSKART": {
@@ -91,8 +91,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 40532280,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 40536587,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "M&M": {
@@ -103,8 +103,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1760706,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 2973234,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "POLYCAB": {
@@ -115,8 +115,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 227304,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 320409,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "PRESTIGE": {
@@ -127,8 +127,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 844346,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 1150893,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "SRF": {
@@ -139,8 +139,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 512805,
-      "timestamp": "2026-11-30 15:32:22",
+      "volume": 513294,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "SIEMENS": {
@@ -151,8 +151,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 219206,
-      "timestamp": "2026-11-30 15:31:26",
+      "volume": 389893,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "STATE BANK OF INDIA": {
@@ -173,8 +173,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 38237169,
-      "timestamp": "2026-11-30 15:32:22",
+      "volume": 38270707,
+      "timestamp": "2026-11-30 16:00:28",
       "status": "success"
     },
     "TECH MAHINDRA": {
