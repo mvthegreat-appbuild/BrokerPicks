@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:46:13.143990+00:00",
+  "updated": "2026-11-30T22:58:11.284974+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -12,15 +12,15 @@
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/news/market-outlook/trade-spotlight-dixon-tech-britannia-lt-infotech-dr-lalescortsfocus_14034161.html%3E/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/author/duhita-thapliyal-PTI/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/company-article/capillary-technologies-india/news/CTI02": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-25-800-profit-booking-among-key-factors-behind-market-decline-14090044.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-setup-for-november-30-top-15-things-to-know-before-the-opening-bell-14091247.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/company-article/pine-labs/news/PLL01": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-rbi-policy-us-jobs-manufacturing-services-pmi-auto-sales-among-10-key-factors-to-watch-14091290.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/action-construction-shares-rise-7-as-cabinet-approves-rs-11-000-cr-scheme-to-boost-cie-manufacturing-ecosystem-in-india-14089491.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/broader-indices-outperform-but-apl-apollo-tubes-ashok-leyland-havells-india-tumble-up-to-29-14091105.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/sbi-plans-to-raise-msme-loan-limit-10-fold-to-rs-50-crore-by-march-2027-14090606.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/coforge-shares-fall-6-to-one-month-low-on-advent-stake-sale-news-pe-firm-denies-imminent-block-deal-bernstein-bullish-14089736.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/global-push-got-india-s-rally-started-domestic-pull-must-keep-it-going-14091779.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/farmers-son-who-left-school-now-runs-rs-42000-crore-kpr-mill-how-k-p-ramasamy-built-a-textile-empire-with-95-percent-women-workforce-14091628.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
+    "https://www.moneycontrol.com/news/business/markets/broader-indices-outperform-but-apl-apollo-tubes-ashok-leyland-havells-india-tumble-up-to-29-14091105.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
