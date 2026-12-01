@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:28:43.583623+00:00",
+  "updated": "2026-12-01T05:41:42.534612+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -18,7 +18,7 @@
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
-    "excluded_original_undated": 4,
+    "excluded_original_undated": 0,
     "excluded_original_future": 0,
     "confirmed_recommendations": 7,
     "unverified_trade_candidates": 2,
