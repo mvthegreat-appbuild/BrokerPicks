@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:38:13.662096+00:00",
+  "updated": "2026-12-03T00:47:11.407489+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -20,16 +20,15 @@
     "https://www.moneycontrol.com/news/business/markets/action-construction-shares-rise-7-as-cabinet-approves-rs-11-000-cr-scheme-to-boost-cie-manufacturing-ecosystem-in-india-14089491.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-26-000-profit-booking-among-key-factors-behind-market-decline-14092347.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-2-top-15-things-to-know-before-the-opening-bell-14093247.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/farmers-son-who-left-school-now-runs-rs-42000-crore-kpr-mill-how-k-p-ramasamy-built-a-textile-empire-with-95-percent-women-workforce-14091628.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/sbi-plans-to-raise-msme-loan-limit-10-fold-to-rs-50-crore-by-march-2027-14090606.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 14,
-    "decoded_moneycontrol_urls": 14,
+    "rss_unique_recent_articles": 13,
+    "decoded_moneycontrol_urls": 13,
     "unresolved_google_links": 0,
-    "article_fetch_failures": 14,
-    "excluded_rss_old": 94,
+    "article_fetch_failures": 13,
+    "excluded_rss_old": 95,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
