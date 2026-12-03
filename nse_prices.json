@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:59:40.395152+00:00",
+  "updated": "2026-12-03T12:13:52.836851+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -20,27 +20,13 @@
     },
     "BAJFINANCE": {
       "name": "Bajaj Finance",
-      "cmp": 1087.9,
-      "change": 3.1,
-      "change_percent": 0.29,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 9590711,
-      "timestamp": "2026-12-03 15:28:44",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "CIPLA": {
       "name": "Cipla",
-      "cmp": 1460.0,
-      "change": 26.8,
-      "change_percent": 1.87,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 4482910,
-      "timestamp": "2026-12-03 15:28:26",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "HDFC LIFE": {
       "name": "HDFC Life",
@@ -49,15 +35,8 @@
     },
     "HAVELLS": {
       "name": "Havells",
-      "cmp": 1120.3,
-      "change": 3.3,
-      "change_percent": 0.3,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 764480,
-      "timestamp": "2026-12-03 15:28:44",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "HINDUSTAN PETROLEUM": {
       "name": "Hindustan Petroleum",
@@ -71,111 +50,48 @@
     },
     "ICICIBANK": {
       "name": "ICICI Bank",
-      "cmp": 1635.8,
-      "change": -14.2,
-      "change_percent": -0.86,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 13706277,
-      "timestamp": "2026-12-03 15:28:26",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "ITC": {
       "name": "ITC",
-      "cmp": 299.15,
-      "change": -4.35,
-      "change_percent": -1.43,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 17840525,
-      "timestamp": "2026-12-03 15:28:26",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "INDIGO": {
       "name": "IndiGo",
-      "cmp": 5466.5,
-      "change": -3.5,
-      "change_percent": -0.06,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 407217,
-      "timestamp": "2026-12-03 15:28:26",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "LENSKART": {
       "name": "Lenskart",
-      "cmp": 713.5,
-      "change": -7.2,
-      "change_percent": -1.0,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 4642086,
-      "timestamp": "2026-12-03 15:28:44",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "PRESTIGE": {
       "name": "Prestige Estates",
-      "cmp": 1775.0,
-      "change": -15.0,
-      "change_percent": -0.84,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 324913,
-      "timestamp": "2026-12-03 15:28:44",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "SRF": {
       "name": "SRF",
-      "cmp": 2628.0,
-      "change": 16.0,
-      "change_percent": 0.61,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 470639,
-      "timestamp": "2026-12-03 15:28:44",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "SIEMENS": {
       "name": "Siemens",
-      "cmp": 3750.6,
-      "change": 1.1,
-      "change_percent": 0.03,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 213262,
-      "timestamp": "2026-12-03 15:28:26",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "SWIGGY": {
       "name": "Swiggy",
-      "cmp": 181.2,
-      "change": -11.82,
-      "change_percent": -6.12,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 29095254,
-      "timestamp": "2026-12-03 15:28:44",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "cmp": 160.8,
-      "change": -0.6,
-      "change_percent": -0.37,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 24635871,
-      "timestamp": "2026-12-03 15:28:44",
-      "status": "success"
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "TECH MAHINDRA": {
       "name": "Tech Mahindra",
