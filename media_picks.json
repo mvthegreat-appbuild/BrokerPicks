@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:42:17.091464+00:00",
+  "updated": "2026-12-03T21:45:20.722518+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -10,30 +10,24 @@
   "errors": {
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html/amp": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html/amp": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/market-outlook/trade-spotlight-dixon-tech-britannia-lt-infotech-dr-lalescortsfocus_14034161.html%3E/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/author/priyanjali-ghose-raje/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/markets/indian-indices/top-nseinddigital-companies-list/130?classic=true&categoryId=3&ex=N": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/company-article/tatacapital/news/TCL06": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "http://www.moneycontrol.com/company-article/coforge/news/NII02": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "http://www.moneycontrol.com/company-article/meesho/news/ML13": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/banking/canara-bank-bank-of-baroda-union-bank-notify-exchanges-of-december-3-bank-strike-article-14093314.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/startup/eternal-opens-in-house-ai-app-building-platform-ether-to-enterprises-14094386.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/company-article/acutaaschemicals/news/AO05": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "http://www.moneycontrol.com/company-article/capillary-technologies-india/news/CTI02": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-2-top-15-things-to-know-before-the-opening-bell-14093247.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/radico-khaitan-united-spirits-shares-fall-up-to-5-as-delhi-govt-likely-to-hike-in-excise-duty-for-sale-of-alcohol-14092400.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
+    "https://www.moneycontrol.com/news/business/markets/radico-khaitan-united-spirits-shares-fall-up-to-5-as-delhi-govt-likely-to-hike-in-excise-duty-for-sale-of-alcohol-14092400.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-26-000-profit-booking-among-key-factors-behind-market-decline-14092347.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/news/business/domestic-brokerages-see-india-s-h1fy27-gdp-growth-masking-a-slower-second-half-14094655.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/news/business/markets/farmers-son-who-left-school-now-runs-rs-42000-crore-kpr-mill-how-k-p-ramasamy-built-a-textile-empire-with-95-percent-women-workforce-14091628.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 18,
-    "decoded_moneycontrol_urls": 18,
+    "rss_unique_recent_articles": 12,
+    "decoded_moneycontrol_urls": 12,
     "unresolved_google_links": 0,
-    "article_fetch_failures": 18,
-    "excluded_rss_old": 91,
+    "article_fetch_failures": 12,
+    "excluded_rss_old": 97,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
