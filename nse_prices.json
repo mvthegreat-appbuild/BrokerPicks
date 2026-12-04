@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:45:07.909526+00:00",
+  "updated": "2026-12-04T04:55:31.645607+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -8,18 +8,8 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "ADANI PORTS": {
-      "name": "Adani Ports",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "AXIS BANK": {
       "name": "Axis Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "BAJFINANCE": {
-      "name": "Bajaj Finance",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
@@ -43,33 +33,8 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "HINDUSTAN UNILEVER": {
-      "name": "Hindustan Unilever",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "ICICIBANK": {
       "name": "ICICI Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "ITC": {
-      "name": "ITC",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "INDIGO": {
-      "name": "IndiGo",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "LENSKART": {
-      "name": "Lenskart",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "PRESTIGE": {
-      "name": "Prestige Estates",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
@@ -90,11 +55,6 @@
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "TECH MAHINDRA": {
-      "name": "Tech Mahindra",
       "status": "unavailable",
       "error": "CMP unavailable"
     }
