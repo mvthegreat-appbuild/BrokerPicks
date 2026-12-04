@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-04T11:25:08.696453+00:00",
+  "updated": "2026-12-04T12:30:22.857648+00:00",
   "sources": [
     "Moneycontrol"
   ],
   "source_counts": {
-    "Moneycontrol": 2
+    "Moneycontrol": 6
   },
   "collection_window_days": 10,
   "errors": {},
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 14,
-    "decoded_moneycontrol_urls": 13,
-    "unresolved_google_links": 1,
+    "rss_unique_recent_articles": 17,
+    "decoded_moneycontrol_urls": 17,
+    "unresolved_google_links": 0,
     "article_fetch_failures": 0,
-    "excluded_rss_old": 95,
+    "excluded_rss_old": 92,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
-    "excluded_original_undated": 0,
+    "excluded_original_undated": 7,
     "excluded_original_future": 0,
-    "confirmed_recommendations": 2,
-    "unverified_trade_candidates": 2,
-    "explicit_stock_sections_detected": 4
+    "confirmed_recommendations": 6,
+    "unverified_trade_candidates": 3,
+    "explicit_stock_sections_detected": 9
   },
   "items": [
     {
@@ -56,6 +56,70 @@
       "section_verified": true,
       "date_verified": true,
       "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Mankind Pharma",
+      "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com",
+      "published_at": "2026-12-01T02:58:19+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "entry": "2739.50",
+      "target": "2700",
+      "stop_loss": "2680",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Larsen & Toubro",
+      "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com",
+      "published_at": "2026-12-01T02:58:19+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "entry": "4418.8",
+      "target": "4600, 4720",
+      "stop_loss": "4250",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Infosys",
+      "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com",
+      "published_at": "2026-12-01T02:58:19+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "entry": "1184.4",
+      "target": "1260",
+      "stop_loss": "1140",
+      "holding_period": "s, with the daily Relative Strength Index (RSI) sustaining a",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "TCS",
+      "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com",
+      "published_at": "2026-12-01T02:58:19+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "entry": "2600.2",
+      "target": "2900",
+      "stop_loss": "2400",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
     }
   ],
   "watchlist_items": [
@@ -82,6 +146,22 @@
       "published_at": "2026-12-03T03:06:01+00:00",
       "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
       "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+      "entry": "",
+      "target": "",
+      "stop_loss": "",
+      "holding_period": "",
+      "recommendation_status": "Unverified article - not a confirmed recommendation",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Larsen & Toubro",
+      "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com",
+      "published_at": "2026-12-01T02:58:19+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
       "entry": "",
       "target": "",
       "stop_loss": "",
