@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:26:23.192365+00:00",
+  "updated": "2026-12-05T04:29:42.163160+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -25,8 +25,8 @@
       "timestamp": "2026-12-04 16:00:28",
       "status": "success"
     },
-    "HDFC LIFE": {
-      "name": "HDFC Life",
+    "CUMMINS": {
+      "name": "Cummins",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
