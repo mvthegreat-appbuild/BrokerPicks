@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:47:45.145015+00:00",
+  "updated": "2026-12-05T00:58:24.008173+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -21,16 +21,15 @@
     "http://www.moneycontrol.com/company-article/meesho/news/ML13": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/banking/canara-bank-bank-of-baroda-union-bank-notify-exchanges-of-december-3-bank-strike-article-14093314.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "http://www.moneycontrol.com/company-article/capillary-technologies-india/news/CTI02": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-4-top-15-things-to-know-before-the-opening-bell-14095443.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/radico-khaitan-united-spirits-shares-fall-up-to-5-as-delhi-govt-likely-to-hike-in-excise-duty-for-sale-of-alcohol-14092400.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/startup/eternal-opens-in-house-ai-app-building-platform-ether-to-enterprises-14094386.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 16,
-    "decoded_moneycontrol_urls": 16,
+    "rss_unique_recent_articles": 15,
+    "decoded_moneycontrol_urls": 15,
     "unresolved_google_links": 0,
-    "article_fetch_failures": 16,
+    "article_fetch_failures": 15,
     "excluded_rss_old": 94,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
