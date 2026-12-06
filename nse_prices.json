@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-06T02:43:08.421837+00:00",
+  "updated": "2026-12-06T03:38:48.039659+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
     "ADANI ENERGY": {
       "name": "Adani Energy",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "ADANI PORTS": {
+      "name": "Adani Ports",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "ADANI POWER": {
+      "name": "Adani Power",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
@@ -56,6 +66,18 @@
       "high": null,
       "low": null,
       "volume": 11493163,
+      "timestamp": "2026-12-04 16:00:28",
+      "status": "success"
+    },
+    "IRFC": {
+      "name": "IRFC",
+      "cmp": 79.57,
+      "change": 0.02,
+      "change_percent": 0.03,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 7060392,
       "timestamp": "2026-12-04 16:00:28",
       "status": "success"
     },
