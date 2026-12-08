@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:41:51.918976+00:00",
+  "updated": "2026-12-08T17:35:50.724449+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -35,8 +35,15 @@
     },
     "DLF": {
       "name": "DLF",
-      "status": "unavailable",
-      "error": "CMP unavailable"
+      "cmp": 803.55,
+      "change": 17.55,
+      "change_percent": 2.23,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 2262819,
+      "timestamp": "2026-12-08 16:00:27",
+      "status": "success"
     },
     "HDFC BANK": {
       "name": "HDFC Bank",
@@ -45,8 +52,15 @@
     },
     "HAVELLS": {
       "name": "Havells",
-      "status": "unavailable",
-      "error": "CMP unavailable"
+      "cmp": 1115.0,
+      "change": 5.2,
+      "change_percent": 0.47,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 600032,
+      "timestamp": "2026-12-08 16:00:27",
+      "status": "success"
     },
     "HINDUSTAN PETROLEUM": {
       "name": "Hindustan Petroleum",
@@ -55,13 +69,27 @@
     },
     "ICICIBANK": {
       "name": "ICICI Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
+      "cmp": 1666.5,
+      "change": 14.3,
+      "change_percent": 0.87,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 16452848,
+      "timestamp": "2026-12-08 16:00:27",
+      "status": "success"
     },
     "IRFC": {
       "name": "IRFC",
-      "status": "unavailable",
-      "error": "CMP unavailable"
+      "cmp": 79.95,
+      "change": -0.05,
+      "change_percent": -0.06,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 7322115,
+      "timestamp": "2026-12-08 16:00:27",
+      "status": "success"
     },
     "SRF": {
       "name": "SRF",
@@ -101,8 +129,15 @@
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "status": "unavailable",
-      "error": "CMP unavailable"
+      "cmp": 165.6,
+      "change": 3.1,
+      "change_percent": 1.91,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 35467944,
+      "timestamp": "2026-12-08 16:00:27",
+      "status": "success"
     }
   }
 }
