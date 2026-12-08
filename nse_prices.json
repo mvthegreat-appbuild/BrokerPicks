@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:12:06.032825+00:00",
+  "updated": "2026-12-08T11:07:19.049786+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -41,8 +41,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 2209361,
-      "timestamp": "2026-12-08 15:41:26",
+      "volume": 2262819,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     },
     "HDFC BANK": {
@@ -58,8 +58,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 460342,
-      "timestamp": "2026-12-08 15:41:26",
+      "volume": 600032,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     },
     "HINDUSTAN PETROLEUM": {
@@ -75,8 +75,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 15930248,
-      "timestamp": "2026-12-08 15:41:26",
+      "volume": 16452848,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     },
     "IRFC": {
@@ -87,8 +87,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 7287913,
-      "timestamp": "2026-12-08 15:41:26",
+      "volume": 7322115,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     },
     "SRF": {
@@ -99,8 +99,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1231782,
-      "timestamp": "2026-12-08 15:41:26",
+      "volume": 1239538,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     },
     "SIEMENS": {
@@ -111,8 +111,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 119132,
-      "timestamp": "2026-12-08 15:41:26",
+      "volume": 122811,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     },
     "SWIGGY": {
@@ -123,8 +123,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 13411673,
-      "timestamp": "2026-12-08 15:41:26",
+      "volume": 13469177,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     },
     "TATASTEEL": {
@@ -135,8 +135,8 @@
       "open": null,
       "high": null,
       "low": null,
-      "volume": 35446550,
-      "timestamp": "2026-12-08 15:42:27",
+      "volume": 35467944,
+      "timestamp": "2026-12-08 16:00:27",
       "status": "success"
     }
   }
