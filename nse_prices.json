@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:34:12.675350+00:00",
+  "updated": "2026-12-09T12:09:29.353570+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -52,9 +52,9 @@
     },
     "HAVELLS": {
       "name": "Havells",
-      "cmp": 1114.0,
-      "change": -1.0,
-      "change_percent": -0.09,
+      "cmp": 1115.0,
+      "change": 0.0,
+      "change_percent": 0.0,
       "open": null,
       "high": null,
       "low": null,
