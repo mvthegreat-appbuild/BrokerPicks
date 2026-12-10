@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:58:12.542166+00:00",
+  "updated": "2026-12-10T21:07:08.479314+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -20,8 +20,8 @@
     "https://www.moneycontrol.com/news/business/markets/sensex-up-300-pts-from-day-s-low-nifty-above-25-950-decline-in-crude-oil-prices-among-key-factors-behind-market-rise-14098459.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-falls-300-pts-from-day-s-high-nifty-near-25-700-5-key-reasons-behind-markets-turning-red-14097490.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/from-losses-to-profits-14-stocks-stage-earnings-turnaround-ather-tata-motors-among-them-14100053.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-11-top-15-things-to-know-before-the-opening-bell-14101127.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-rises-200-pts-nifty-above-25-750-buying-in-it-shares-among-key-factors-behind-market-rise-14097451.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-11-top-15-things-to-know-before-the-opening-bell-14101127.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-falls-400-pts-from-day-s-high-nifty-below-25-700-key-reasons-behind-market-decline-14095877.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
