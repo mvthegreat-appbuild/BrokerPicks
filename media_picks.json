@@ -1,30 +1,78 @@
 {
-  "updated": "2026-12-11T03:11:23.189151+00:00",
+  "updated": "2026-12-11T05:07:41.095195+00:00",
   "sources": [
     "Moneycontrol"
   ],
   "source_counts": {
-    "Moneycontrol": 4
+    "Moneycontrol": 9
   },
   "collection_window_days": 10,
   "errors": {},
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 13,
-    "decoded_moneycontrol_urls": 11,
-    "unresolved_google_links": 2,
+    "rss_unique_recent_articles": 16,
+    "decoded_moneycontrol_urls": 15,
+    "unresolved_google_links": 1,
     "article_fetch_failures": 0,
-    "excluded_rss_old": 93,
+    "excluded_rss_old": 91,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
     "excluded_original_undated": 0,
     "excluded_original_future": 0,
-    "confirmed_recommendations": 4,
-    "unverified_trade_candidates": 0,
-    "explicit_stock_sections_detected": 4
+    "confirmed_recommendations": 9,
+    "unverified_trade_candidates": 3,
+    "explicit_stock_sections_detected": 12
   },
   "items": [
+    {
+      "source": "Moneycontrol",
+      "stock": "Coromandel International",
+      "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com",
+      "published_at": "2026-12-11T03:03:14+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "entry": "2028.3, 2160, 1950",
+      "target": "2160",
+      "stop_loss": "1950",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Quess Corp",
+      "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com",
+      "published_at": "2026-12-11T03:03:14+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "entry": "344.35, 370, 326",
+      "target": "370",
+      "stop_loss": "326",
+      "holding_period": ", indicating the potential for a significant upward move",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Pidilite Industries",
+      "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com",
+      "published_at": "2026-12-11T03:03:14+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "entry": "1599.8",
+      "target": "1678, 1750",
+      "stop_loss": "1509",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
     {
       "source": "Moneycontrol",
       "stock": "Eicher Motors",
@@ -88,7 +136,88 @@
       "section_verified": true,
       "date_verified": true,
       "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Godrej Consumer Products",
+      "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com",
+      "published_at": "2026-12-07T03:09:22+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+      "entry": "935.85",
+      "target": "1005",
+      "stop_loss": "916",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Tata Motors",
+      "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com",
+      "published_at": "2026-12-07T03:09:22+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+      "entry": "433.55",
+      "target": "465",
+      "stop_loss": "420",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
     }
   ],
-  "watchlist_items": []
+  "watchlist_items": [
+    {
+      "source": "Moneycontrol",
+      "stock": "Coromandel International",
+      "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com",
+      "published_at": "2026-12-11T03:03:14+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "entry": "",
+      "target": "",
+      "stop_loss": "",
+      "holding_period": "",
+      "recommendation_status": "Unverified article - not a confirmed recommendation",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Quess Corp",
+      "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com",
+      "published_at": "2026-12-11T03:03:14+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+      "entry": "",
+      "target": "",
+      "stop_loss": "",
+      "holding_period": "",
+      "recommendation_status": "Unverified article - not a confirmed recommendation",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Bharat Dynamics",
+      "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com",
+      "published_at": "2026-12-07T03:09:22+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+      "entry": "",
+      "target": "",
+      "stop_loss": "",
+      "holding_period": "",
+      "recommendation_status": "Unverified article - not a confirmed recommendation",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    }
+  ]
 }
