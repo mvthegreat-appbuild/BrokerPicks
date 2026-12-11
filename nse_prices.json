@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:04:46.621036+00:00",
+  "updated": "2026-12-11T04:42:51.035106+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -8,21 +8,16 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "AXIS BANK": {
-      "name": "Axis Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "BAJFINANCE": {
       "name": "Bajaj Finance",
-      "cmp": 1073.4,
-      "change": -17.5,
-      "change_percent": -1.6,
+      "cmp": 1074.9,
+      "change": 1.5,
+      "change_percent": 0.14,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 3128687,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 963886,
+      "timestamp": "2026-12-11 10:12:26",
       "status": "success"
     },
     "BAJAJ FINSERV": {
@@ -35,6 +30,18 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
+    "COFORGE": {
+      "name": "Coforge",
+      "cmp": 2250.0,
+      "change": 13.4,
+      "change_percent": 0.6,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 724222,
+      "timestamp": "2026-12-11 10:12:26",
+      "status": "success"
+    },
     "CUMMINS": {
       "name": "Cummins",
       "status": "unavailable",
@@ -42,50 +49,50 @@
     },
     "DLF": {
       "name": "DLF",
-      "cmp": 788.5,
-      "change": 0.5,
-      "change_percent": 0.06,
+      "cmp": 786.95,
+      "change": -1.55,
+      "change_percent": -0.2,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1587571,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 351661,
+      "timestamp": "2026-12-11 10:11:01",
       "status": "success"
     },
     "DIXON": {
       "name": "Dixon",
-      "cmp": 12550.0,
-      "change": -345.0,
-      "change_percent": -2.68,
+      "cmp": 12476.0,
+      "change": -74.0,
+      "change_percent": -0.59,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 446860,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 146071,
+      "timestamp": "2026-12-11 10:12:26",
       "status": "success"
     },
     "FORTIS": {
       "name": "Fortis Healthcare",
-      "cmp": 877.0,
-      "change": -2.25,
-      "change_percent": -0.26,
+      "cmp": 878.55,
+      "change": 1.65,
+      "change_percent": 0.19,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1073419,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 166929,
+      "timestamp": "2026-12-11 10:12:26",
       "status": "success"
     },
     "GAIL": {
       "name": "GAIL",
-      "cmp": 201.38,
-      "change": 2.88,
-      "change_percent": 1.45,
+      "cmp": 200.85,
+      "change": -0.5,
+      "change_percent": -0.25,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 17810394,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 1795395,
+      "timestamp": "2026-12-11 10:11:01",
       "status": "success"
     },
     "GODREJ PROPERTIES": {
@@ -105,43 +112,65 @@
     },
     "HAVELLS": {
       "name": "Havells",
-      "cmp": 1090.4,
-      "change": -24.6,
-      "change_percent": -2.21,
+      "cmp": 1084.4,
+      "change": -6.0,
+      "change_percent": -0.55,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 483544,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 130725,
+      "timestamp": "2026-12-11 10:12:26",
       "status": "success"
-    },
-    "HERO MOTOCORP": {
-      "name": "Hero MotoCorp",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "ICICIBANK": {
       "name": "ICICI Bank",
-      "cmp": 1660.0,
-      "change": -5.3,
-      "change_percent": -0.32,
+      "cmp": 1652.4,
+      "change": -7.2,
+      "change_percent": -0.43,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 11109659,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 1828989,
+      "timestamp": "2026-12-11 10:11:01",
       "status": "success"
     },
     "IRFC": {
       "name": "IRFC",
-      "cmp": 79.55,
-      "change": -0.05,
-      "change_percent": -0.06,
+      "cmp": 78.88,
+      "change": -0.67,
+      "change_percent": -0.84,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 10761451,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 2077784,
+      "timestamp": "2026-12-11 10:12:26",
+      "status": "success"
+    },
+    "INFO EDGE": {
+      "name": "Info Edge",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "MARUTI SUZUKI": {
+      "name": "Maruti Suzuki",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "MAX HEALTHCARE": {
+      "name": "Max Healthcare",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "MOTHERSON": {
+      "name": "Motherson",
+      "cmp": 166.99,
+      "change": 1.9,
+      "change_percent": 1.15,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 3176301,
+      "timestamp": "2026-12-11 10:12:26",
       "status": "success"
     },
     "SBI LIFE": {
@@ -156,47 +185,18 @@
     },
     "SWIGGY": {
       "name": "Swiggy",
-      "cmp": 192.8,
-      "change": 10.49,
-      "change_percent": 5.75,
+      "cmp": 202.92,
+      "change": 8.8,
+      "change_percent": 4.56,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 92724442,
-      "timestamp": "2026-12-10 16:00:28",
-      "status": "success"
-    },
-    "TATASTEEL": {
-      "name": "Tata Steel",
-      "cmp": 162.16,
-      "change": -1.59,
-      "change_percent": -0.97,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 22924564,
-      "timestamp": "2026-12-10 16:00:28",
+      "volume": 43180205,
+      "timestamp": "2026-12-11 10:11:01",
       "status": "success"
     },
     "TECH MAHINDRA": {
       "name": "Tech Mahindra",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "TITAN": {
-      "name": "Titan",
-      "cmp": 4813.7,
-      "change": 47.9,
-      "change_percent": 1.01,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 1042747,
-      "timestamp": "2026-12-10 16:00:28",
-      "status": "success"
-    },
-    "ULTRATECH CEMENT": {
-      "name": "UltraTech Cement",
       "status": "unavailable",
       "error": "CMP unavailable"
     }
