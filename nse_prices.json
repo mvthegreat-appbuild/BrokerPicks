@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:06:31.155042+00:00",
+  "updated": "2026-12-12T17:58:59.800384+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -20,8 +20,8 @@
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
     },
-    "BAJAJ FINSERV": {
-      "name": "Bajaj Finserv",
+    "BHARAT ELECTRONICS": {
+      "name": "Bharat Electronics",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
@@ -41,11 +41,6 @@
       "volume": 2065950,
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
-    },
-    "CUMMINS": {
-      "name": "Cummins",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "DLF": {
       "name": "DLF",
@@ -105,11 +100,6 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "HDFC LIFE": {
-      "name": "HDFC Life",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "HAVELLS": {
       "name": "Havells",
       "cmp": 1100.0,
@@ -146,11 +136,6 @@
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
     },
-    "INFO EDGE": {
-      "name": "Info Edge",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "MARUTI SUZUKI": {
       "name": "Maruti Suzuki",
       "status": "unavailable",
@@ -163,20 +148,15 @@
     },
     "MOTHERSON": {
       "name": "Motherson",
-      "cmp": 0.0,
-      "change": 0.0,
-      "change_percent": 0.0,
+      "cmp": 169.25,
+      "change": 4.25,
+      "change_percent": 2.58,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 0,
+      "volume": 10441208,
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
-    },
-    "SBI LIFE": {
-      "name": "SBI Life",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "STATE BANK OF INDIA": {
       "name": "State Bank of India",
@@ -195,8 +175,25 @@
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
     },
+    "TATASTEEL": {
+      "name": "Tata Steel",
+      "cmp": 161.3,
+      "change": -0.86,
+      "change_percent": -0.53,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 20829883,
+      "timestamp": "2026-12-11 16:00:28",
+      "status": "success"
+    },
     "TECH MAHINDRA": {
       "name": "Tech Mahindra",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "ULTRATECH CEMENT": {
+      "name": "UltraTech Cement",
       "status": "unavailable",
       "error": "CMP unavailable"
     }
