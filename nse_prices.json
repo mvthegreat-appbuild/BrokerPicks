@@ -1,13 +1,8 @@
 {
-  "updated": "2026-12-13T07:20:35.503926+00:00",
+  "updated": "2026-12-13T22:57:24.441094+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
-    "ADANI POWER": {
-      "name": "Adani Power",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "BAJFINANCE": {
       "name": "Bajaj Finance",
       "cmp": 1096.0,
@@ -29,30 +24,6 @@
       "name": "Bharti Airtel",
       "status": "unavailable",
       "error": "CMP unavailable"
-    },
-    "COFORGE": {
-      "name": "Coforge",
-      "cmp": 2269.0,
-      "change": 34.0,
-      "change_percent": 1.52,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 2065950,
-      "timestamp": "2026-12-11 16:00:28",
-      "status": "success"
-    },
-    "DLF": {
-      "name": "DLF",
-      "cmp": 798.8,
-      "change": 10.3,
-      "change_percent": 1.31,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 2568221,
-      "timestamp": "2026-12-11 16:00:28",
-      "status": "success"
     },
     "DIXON": {
       "name": "Dixon",
@@ -100,18 +71,6 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "HAVELLS": {
-      "name": "Havells",
-      "cmp": 1100.0,
-      "change": 9.6,
-      "change_percent": 0.88,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 592399,
-      "timestamp": "2026-12-11 16:00:28",
-      "status": "success"
-    },
     "ICICIBANK": {
       "name": "ICICI Bank",
       "cmp": 1674.0,
@@ -124,15 +83,15 @@
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
     },
-    "IRFC": {
-      "name": "IRFC",
-      "cmp": 79.96,
-      "change": 0.41,
-      "change_percent": 0.52,
+    "ITC": {
+      "name": "ITC",
+      "cmp": 305.5,
+      "change": 4.4,
+      "change_percent": 1.46,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 8284274,
+      "volume": 15176116,
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
     },
@@ -148,13 +107,13 @@
     },
     "MOTHERSON": {
       "name": "Motherson",
-      "cmp": 169.25,
-      "change": 4.25,
-      "change_percent": 2.58,
+      "cmp": 0.0,
+      "change": 0.0,
+      "change_percent": 0.0,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 10441208,
+      "volume": 0,
       "timestamp": "2026-12-11 16:00:28",
       "status": "success"
     },
@@ -189,11 +148,6 @@
     },
     "TECH MAHINDRA": {
       "name": "Tech Mahindra",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "ULTRATECH CEMENT": {
-      "name": "UltraTech Cement",
       "status": "unavailable",
       "error": "CMP unavailable"
     }
