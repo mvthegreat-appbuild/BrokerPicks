@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 16:25 UTC",
+ "updated": "2026-12-14 17:50 UTC",
  "brokers": [
   "Motilal Oswal",
   "ICICI Direct",
@@ -29,6 +29,92 @@
  "items": [
   {
    "broker": "Motilal Oswal",
+   "title": "Buy Rentomojo; target of Rs 750: Motilal Oswal",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFA0UFQ5TnE2cFd5U1F3T0lJcFNRQ1BXd0YxcVBQOHNNZUVTRjdYajEta3h3WDNQWkJGWlMyUkdCdVBfSlZPckdrbDhtMG5mM0Ixb2NfVk8wRklHOW1JUC01ZEJ2WlhsaFQtazMwaWJaUTI5WENfdU5YS1BMdnBqTnRNNlc3SHdXbjFhblRLSXRQaVM2N0dYUUJjN1hpUkVMWWtHU2NrZE5TNXdn0gGyAUFVX3lxTE9rdjVVX2lKREx5dlFsZ25HUENGdTBTY3JneUd4cDAzOTBMT3FuN19rOVl4QmJjSHZucWU5bm1HTWVONnZQRmF4RFY3amVmWC1QclJMMGNzeGpSN1d0RXdrQy1tSjFBQ0pGTEN0aVNlV1JQamk1TTZMQnZXcjZlUlpXNk5ac3RUczl3Q1MwOVRwa1dQaWswU0tFVFZQd2lBZF9KSnFBNUNSOXk0RzVWSHhPWVE?oc=5",
+   "date": "2026-12-14",
+   "target": "750",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Motilal Oswal",
+   "title": "Buy Glenmark Pharma; target of Rs 3700: Motilal Oswal",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdEtzTVdwVnhrSENYRlFFZ1RpUjhyaUFtZC1tODFpbVdnaWVnWEI4Y3I4X3FpaVN6YVBXLTlXVDhjV0hmOENnVWlYbVpFVWhSelRXNnlaMnhySW9WZUVkMHZhOGh5cEx2YkpESEp2eGVMakx6NkJPWDBZY2llTTJmZl8yZmZMTm1qSUtjZ1hPQmNCVlczanJ1QlJ1STROOTExUFI5SHFhS1BNdFVsMEY0cDU0SlR6d9IBuwFBVV95cUxQb3hzVWtDcUR0SUJxWnBNd2hRVVhTLUtnaDhuZWl2UEExN3o1QkJSRjY5WkZHVlRtMHRyTzRRVURMS1RlSGc5dzFuaG00UXpzbmZpNWY4YWlVVmtMRGZwX3lwWUxFRUtYZGc1ZllkbHVWYjJ6bU1ncUxkdVpNUGRDY1ZDNlJSYmVCTGdoU09KcWVjRGdvTWNYVTNseHBxUEJtTmZGYnZHQmFaTGNhWWpsWDZRNEN4WXdNTUQ0?oc=5",
+   "date": "2026-12-14",
+   "target": "3700",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "ICICI Direct",
+   "title": "Buy Alembic Pharma; target of Rs 1300: ICICI Securities",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmRaX0Vtd2JZbmg3aGFWc2cwa09ZOHBrY0o4eWp5bUtkbUNIdko4Ni02ZkV2ODVDTEd6dzhpMlpYZU8xSC1NZkh3bGwwekdGT1owbnM0NzhRZm8yeV91MUdsd3o5bzVON2VOelBkVTFMR3E2ZFlJS2lRWll4OFVHWmNRMUxVVl8yWUg0RzctQmtVdHgyY2pFY1M1cmp1R2xJU2c2d0dMWGUwWnVTTlRMNzJzTXVwbmYx0gG-AUFVX3lxTFBCcnBub0dFVW9BdU41M2ltX0hIUlctWW52LUVQS0dPMXZOcTVldllEcTJEbFlYR1RDU2FGV0lsVGdGcEtpcWIwY2NYNmJnN3BnSFVXU3NRZTFwRWNTOElxc2V4R0JlV2l1M1ZWZGZlTXVWVDFFVVhncl9ZSWRHMERGc3g1TW5ZTmJ3TUtmaXI4YTJ6dVlpZ1FhMWk2LTNIc2dOODdWVTlybXVfZkZ3WXROdXd2ZE5PX1AwN3FIY0E?oc=5",
+   "date": "2026-12-14",
+   "target": "1300",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "ICICI Direct",
+   "title": "Buy Honasa Consumer; target of Rs 750: ICICI Securities",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1psRzJMWWRuSGVRRkpsSWZYTWxERFc2djV0OWRxcGpjaFFFQ3JvaDNMTm5OaVljN241NFpjRXR0eDU4am81cVUzSXdVNWZGYkZDdEotNWVUZGZkdEdLLXVkckdMU29UQTFybkNTQjZuaWo4RDF2WFpuM2xMRlpFLW5wMkxoQlZkQ0xsX0FlVnRNeDhTMlZTSGdvSkRfWk5jblFMaFZnVElIVUtkbGo4RFg4MEVtSW40WWVr0gHAAUFVX3lxTE9fNDl5V0tyUjZLbFBQOENkMXdLVUFCWlptSTRSZkNVUFAybHdsUFhLU29oMlVnbXpQenFmbFlYWkNGcWhlUjBXUTNMTlRfWTVrTlBSTmIxdHViaG9xVl9qQmRkUE9TWGc4UGRKRk41SVFWY0d0ZEtYek0xSVlncW5XRlprX2VDSWJzMm5VbFpaS29BZnVkd3dPY3VpbXdQUFZ3WEpvRzdiSlptdHVFcmFxbjB1dFNEV1pOU1kyR2RhNg?oc=5",
+   "date": "2026-12-14",
+   "target": "750",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Angel One",
+   "title": "Angel One shares climb 5% on reports of scrapping of LTCG tax in Budget 2027 | Should you buy, sell or hold?",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzRYN2E5ZjBxQi1KNjJ2SndBR0tvTk1nX2h3eU1wb1pxbVR6QkxFdXJrRHdEMnI2X0xYdngwc0oxMTlfM2k5Zl9vNE5wT2ZVdjJhUW1ZN1loMktsdVpEdlZSTFJpWXJRdERRUThBTE0wQ3hhRGhiNVdOQVhxSG1YRUZ0d1B4WjNQbEdUM18xWi14MkN2c0RaSVpLYndfWkxXMFNMQmR1VWI3Z1JTUGdZbTdVUGRuNmpkSFBLV1VLZlM4Nk4wbTE1Ujg1cUV1cUdoM2R5dkdXMG9zX3JYUThkV0hIYXY3dVdzN0h6MzZjME1QNnYwaF9tZ25GSlY4YzZSM2I00gGIAkFVX3lxTE5vV1hIM3lka2EwaGZiWmhLUjZhMTc0ZkFBMFA3X1ZRaFh2ZlRETkgwcS1UdDhLY2hfSjVrbUlzcldldTJHUGtMOS1Hc2pWZzdnTl9TeXJOMjJpd05paF9PXzU1bFI2OVRGU1JFTGJfTHpNaXQyYXJleEM4c3RMVWhtR0pWV01lMmxBLXZ3V19KUmNONnFLNG1XQkU1X0stVTR4THBVYmRyemRjLXhzTFl3dmlHcGZvOVhwZkU0V1BIbzI1RUtNYXlYZHBZbFFnRTNya0dDeVltODFJQVEwTnM5SGRtbUcweVdZUl9qc0JxOVYtdmkyQWg3VXlYXzdHYXphOEtwSEVhUQ?oc=5",
+   "date": "2026-12-14",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Geojit",
+   "title": "Buy Bharat Electronics; target of Rs 517: Geojit Financial Services",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWZRTElDeDBCdHQwck42dHNSa1MxY1UzNUxoaGU3S1RDNU9QZThSV252ZXlWQjdQbjFFSC1ZM1hlOWpLdWVyYXVBOGVxdmxNQ1VMVjBSNEctbjJKenFtX3N0OGF1VVVvV19VRU56UDN0RmlkckhKNGRKOGVfZ3MteFJjZXg3Q2pyMEFUZ3pJc2hxN1lqeklBYWpDcEZ4TDF1Y1cyUm51b2I4WWlKd0J4Y25FVUxyM0UwY3hza0tSeFBXZF9sSFFORtIBzgFBVV95cUxOOVY5NlVQbXRkeHRDelBudXZZN0lfeHFHaWV2SWphMU5RZFhOb21sdmdZVkt0OTZqYmhZNU9yalU1U0lJVXRWQWFUNHZ0Q1JBTmZaZFJyYUpCc2ZWOUxrN2RSUzZqaFJ0SUZaYlBZYU92MkpsMVpsN0hIV09vZm5OYUs3TWdzX0FsUjRkbE90cE5XV2hqV3RYUVBBU3dZcFlQMXJWUmZsNF81RV9pOTRWNTgtS29CZFVMRlRrN1pXUnBvTVc5ZlFTUVlFcEs1Zw?oc=5",
+   "date": "2026-12-14",
+   "target": "517",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": [
+    "Bharat Electronics"
+   ]
+  },
+  {
+   "broker": "Nuvama",
+   "title": "3 ‘Buy’ recommendations by Nuvama with 15% to 24% upside potential",
+   "source": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOel9OTWFaaTBEdkMzTDl6NnNkNUV5QlFhYjh4ZWpNak9yVWl4RUp5bEg5QVpzbHprYVJxN3hDcXg0OWZLZkhnRFRaZU1iN3duRHFtMUxQR0dseS1PS0lvT0dsR1g1eHdrX3pCaFloc3h2V21GWjBkVGt0dzBVT0NTTkttRkpFa1hVdzdZbF9Dc2lqNU56UldQTDFHR3RvM3U4UmtwMHJodlVpa1pRU0NsdNIBtwFBVV95cUxQYlF0QWlyLUREc3ktdnhfZ0xtTERCcGYyeWlmcWdIQmdzLW9Xd1huVVFpcUxyajg3VTV4a0FCZ21qWUMtVVYxOGo1M1lXV250UjFLdkxLUWViUEkyZFdVUkU2MUVza3QtdFBnSTQtRUt6RlJKYlFxd29QLUFsRnAyd0xmUEFtQ1lwTTZCazR1UWdXSU5NTHQ0eU5qWG53STEwTThwU1ZBNWE4UTZDWjQyYmNwVFMtUHM?oc=5",
+   "date": "2026-12-14",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Motilal Oswal",
    "title": "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
    "source": "Livemint",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWXpLeFNtWWFaMVZSOTgyWVhGSXgzdmtYeG9oVHRXU1k5ekQxN2FNUnFXWE5qRnpLdXprRS1PbGxadlhGSDE2MFNSNFdrS0Q0MkdiOEZIb3BlalB4bFpZYjNNY2ozekc5MTF6WUpSRnJ3VmhOdGtEWHZGQUt1MEEteGZlT1RDelpLd0hVUy1YR3U0OUY3OThHMUFOcnlRYWVkYzJrNXhiZTU2Rmw4UkF0V3J6MjJoOElfbmd1azA0NmVWVEoxOVY3LXBBaTZsdXBacHA4UlNyQjlDOVV5SXBuaURKUTRDMW02NGVVSm9yWXdLV2hnOHhnMG1lSXpJREFBM19PQ2VreTBHVVBFWnRj0gGUAkFVX3lxTFBiUDVHQlA1UzVhRGdEaGVCSXFuRGV2ZzVjZGJMbUZKM2piWW1rN1RaaFZMT05acVBqSnBWQWt5bG1SMVZVY0Zwc0NHNWN4VV9pWTVxbGgxWDdEY2ZOVk1Mamlmb2E5VVdvNGNOWU5MQ0ViRWQwdFI1VFRPckQtYTZfS2EtdWJ2YlpxQ0JnOUJ3TmFaVV9idU9MZ1VKQ0doWEw2Nk1fOUFSaEhUY1NHNmJJV29OYkhCV2lzYm5BZlN1RmFfV0RXMWo5RDFVTGZ2eHhTWTRXSWZVV0tCZTFWSmxHZ3VKZ20zNGUyeXU4R0J0QXZCZHdYMC1sWHpVVkxHdTZIZjBqaTdDVWdoT1loYTlHejhybQ?oc=5",
@@ -37,6 +123,18 @@
    "stop_loss": "",
    "period": "",
    "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "ICICI Direct",
+   "title": "ICICI Direct Identifies Nine Indian Stocks with Up to 27% Potential Gains",
+   "source": "India News Network",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGk2RHVEOGU5aEUxWVJnNk8xZ0d6V3BldHdMbmNfUEY0UGxMUi10WnRDeTFNdm9fclVUZ3BYQjE0REZtQ3ZZVlI2aW1lOHR3Y1EtcFo2cFZJMDh5UVpkMG16b0F5bEdEZGlfUDNLZTdDOWNXbVE3OXVvRTc4SW8xMVBFazcxcVlXT1ROSGZZdHZSQ3J0eTFMdV8yOVhmLXZBSHE0dVZPQlJXd3BuTmc?oc=5",
+   "date": "2026-12-13",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "",
    "stocks": []
   },
   {
@@ -52,12 +150,12 @@
    "stocks": []
   },
   {
-   "broker": "ICICI Direct",
-   "title": "ICICI Direct Identifies Nine Indian Stocks with Up to 27% Potential Gains",
-   "source": "India News Network",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGk2RHVEOGU5aEUxWVJnNk8xZ0d6V3BldHdMbmNfUEY0UGxMUi10WnRDeTFNdm9fclVUZ3BYQjE0REZtQ3ZZVlI2aW1lOHR3Y1EtcFo2cFZJMDh5UVpkMG16b0F5bEdEZGlfUDNLZTdDOWNXbVE3OXVvRTc4SW8xMVBFazcxcVlXT1ROSGZZdHZSQ3J0eTFMdV8yOVhmLXZBSHE0dVZPQlJXd3BuTmc?oc=5",
+   "broker": "Angel One",
+   "title": "Angel One Q2FY27 Results: Net profit up 58% YoY to ₹3,349 million",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzFMVlI1bUNrVHpEbU4zTDJsdUQ5eTJNVlNSM1hqeWx0NGFkaUhiQ3BuZDNUam0tYm92N3Y2NHhMNWFEYXItWVFvWmE4VFItYU8yN0thRS16NzVtZ21Uck91TW1PeHctcUVVMDFDc2s0bHVYTHdBWW9VMFNDakVudEVJbWRzblUwVHlYQ3F6NDF0NEFrNFhFWHF5bUtQMHgxOW1RUW50LXR4VnBmSU1sZE96UGQ0YmhjTjFTMWh2X3NWUQ?oc=5",
    "date": "2026-12-13",
-   "target": "",
+   "target": "3349",
    "stop_loss": "",
    "period": "",
    "call": "",
@@ -88,18 +186,6 @@
    "stocks": []
   },
   {
-   "broker": "Nuvama",
-   "title": "Apollo Micro Systems schedules investor meets with Citi, Nuvama in August",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXFuTVdNdl85ZTJzSGNWODcyci10bjllZFFTMDl1RlJSaDVCUTg2RkNRY0hQT0VGalg3YUViM3JPM2lTQ1Y2Yi1WRFVhelhxWFAtOS12QnJWOC1OZ2pWOVY5Q21Kb3VhUEl2Y1lvcHRTbnJVQ19VdVZFVmlJQjJfQmpyaGRxdV9LMHFNWlJLUkNaRUNWaHJEc3ZVTUlpSm1hRzZEamROdXpIdkpoNm1nUzBjR1ctMG5qNGtlOHZZdzk1dmxUbjZfcg?oc=5",
-   "date": "2026-12-13",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "",
-   "stocks": []
-  },
-  {
    "broker": "Motilal Oswal",
    "title": "Motilal Oswal sees 56% upside on this technical textile stock- up 13% from its IPO price - Do you own? Check target",
    "source": "Livemint",
@@ -110,21 +196,6 @@
    "period": "",
    "call": "",
    "stocks": []
-  },
-  {
-   "broker": "ICICI Direct",
-   "title": "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSFJHRk53N09PSHcwY3pDWkQtZVpZOUpuQ1BjU09jZ1YxelNFUWMzVWdpSFRDWkRjNkZsTG9FenRnTURVOVZLWDc4SlpISGlwRGFER1pQSUtyVy1aR0lDZUU1QkVRWHp3Zm9OT25sMThhMjk2bm93ZTZDckNuajZlMGxwOHRXS0ZWeV9GWFhBb0VDN3YzSXhhNHEyYzJWWGF4ZTVvWkJ0SVE1T2NtQ0xFUk40U3dZekMwZ1FPcjNoNjVFekZUSjhtYzJfdUJ5cnR3UGV3YUdvOUYtbzdwNGJiNnhmTjFCZjYxSWdBNUs4OU1vVHFncW1qYlNUcEZJei1DdEtEUVhueEVZU2w10gGSAkFVX3lxTE1fMlJyV1MzNGY3WUJWSFJTVVlzYnpFUktUT3o4OWRGQkMzM0IzeDdxQU5xM3JheGloS1ZWQlRseWhlRVBfOU91YmNSM1VfV1NpOHp5RHdVNmxDanZ4UmFJcFVoRmtUTHNNTlc4b2F6TV8yajNqdk1LLXVqd3BDYzNSdmFzNU1KV0RySzNyalhnM3d1cVdmejBLZHpRUktOZmZGLTctdGpqSzdYdzZLUENHMzZuQzZ3b0VaZHNGMm03NmxTS0NnUHZXTlo3NEFwRURZZ0RFTndsYmRZWDROcDJKX3A5WGpIWGNwWkk1TTU4bjZrWXBfVHFOSzZOM2pIOElQOVlXSndqU0ZwTHIxc2k1d1E?oc=5",
-   "date": "2026-12-12",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": [
-    "ITC",
-    "State Bank of India"
-   ]
   },
   {
    "broker": "IIFL Capital",
@@ -153,6 +224,18 @@
    ]
   },
   {
+   "broker": "Anand Rathi",
+   "title": "ANANDRATHI Share Price Today - Anand Rathi Wealth on NSE/BSE",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TXzRMem50LVotQVNKY3dYQm5uc1JEMnM1VWlnb0pMNXRSTFA5RVNrUElMQVVYYjVWd1dDRHFXUXVTN1M2OTJjSUlnNFVrWmxYVm1oX2VfTW1kQkhyQXFJ?oc=5",
+   "date": "2026-12-12",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "",
+   "stocks": []
+  },
+  {
    "broker": "Ventura",
    "title": "LG Electronics India Share Price Target at Rs 2,223: Ventura Securities",
    "source": "TopNews",
@@ -169,6 +252,18 @@
    "title": "4 ‘Buy’ recommendations by Motilal Oswal with 31% to 34% upside potential",
    "source": "The Financial Express",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenJObzZoWmlIQUVDRHRwZm9qQ3RZOGs5dk5nTFNMZllqRkwyUVpRN2ZKTDNUNldiYnBKVmlmQzlMUUlWaGJGMnVkeGIwR1dvLUVNcko2cXFqYjRIbmhfOFcyaXFJTmtfZzhhSlhkMHkwdUMxMXdZeFd5UkVuT1ZNemY1cmg4SVVZLVFGZjBMTEZKZ2R1cVdMdndCdzlUTTQyVkJxMTRMSl8wbzhEbzBpaEtoWm1fU0JMWEHSAcABQVVfeXFMTUFqOWhPX1NtbG5LLWRQamVuQ2tPRnQyTW5iSlEzSTByUVhyZFcxcDZobFZhYmdyaV9nS3I1Smc2ckVfRnVsTVN2dEhuTU1jb0ZPUmxrVklaREFGVU02M0lGYlc1Nk1sRE1aRE1oU3VpVFlhYVB4SWdLamhxMXk2M3JZb2dhem8tYkFwYmFfUWxTZzVDVE53VEtsLTRKOTlfTEVGVnFwTVBIMFd1aDZ0ZVg2TE9PQkJIYm5nWUxmakw2?oc=5",
+   "date": "2026-12-11",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Motilal Oswal",
+   "title": "EAAA India Gets 'Buy' Rating As Motilal Oswal Initiates Coverage; Check Target Price",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWXh6ZFVmSEZzXzY5d203TXkxWHY4S1JlQlp2R1pQM19YNjh2aGttQ29DeDhuellVYkVfZGN6TVRJRG9XeHVuWjg5NUtJcWVSM2FqRllYUkdaRmNRZXR3dWJqOFlKNnEyNU5YX1lLUzI5YjVjeFR1U1RmOFExOG9MTmt1eVlMS2VTTWd2azhpbXlPSUQwQ2lwbUZoakdzRVB5WVh5YmNjMzhKdEczWmFwbGktUUJOMDYzTHc1LWpUQUtyYU04WkM4QkZlSk5pWWFSejlGWW5HZnNHYm44czIwVkM5bVhvWW9TQnB4emhsMlVIT1MyMXc?oc=5",
    "date": "2026-12-11",
    "target": "",
    "stop_loss": "",
@@ -201,22 +296,10 @@
    "stocks": []
   },
   {
-   "broker": "Motilal Oswal",
-   "title": "Buy EAAA India Alternatives; target of Rs 2550: Motilal Oswal",
-   "source": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdHFZdVZQSGtMc1pORzV4UFJXOXFJRTJNci1xeW1rdkp2YjVveDZmTF95ZG40NENtejI0bm1RNzFMN2owZE40NjAzZm5aMlVxM2dka1BITkZULWpQQUlOdThSVF95a09rU0I2eVIwZkg5MnlGdXlld0IyamRnNDMyeXk4R3p1bXMwUmVET3prRDZnS2RlRVNYZm9WM1BYdVlaTzNqNTJ1cnh4S0xqYUVDU081cUFQWFhqanBTS1g5MVjSAcYBQVVfeXFMUEQ4ZHJNSWdGTVVNZHZ0ZlV4eWJVRGhva0tjcGZnWTNubGU0MnVOQ0k4Vlpnd184VHg1d01uUlYzNU84blJiYVcxelpCa2dKUmpJMGFsZk5VbHVnWFNhNFdEaEpPNkhsd2F0UTFwZERsNUo5REE0YUVZQWJFWTBWZ1lBVXNOTlNlR0M0MUdaeFRyZ3Zhb0tjdkZjUE5OX1dQb2JZcjd5NGltNkZPM1p3Y25hTnRzcFlkYm9UeW1WTmVOdEMtUlBn?oc=5",
-   "date": "2026-12-11",
-   "target": "2550",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
-  },
-  {
    "broker": "ICICI Direct",
    "title": "Buy Swiggy; target of Rs 400: ICICI Securities",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOUR4bE9POW11anE1Yk96a2JhWWdxckhLVGxPZWxUMkJFdmpObE1mbzdZOEE1enE5M0lReVgzc0lCalZlaldXOWk1WFpoUjE2eEZSOWY5YmNYVFJLaWVSU0J2U080Q08zWThqS1d1MkhNQTZZRVpOb0hWUXR4X1dKZVRTR0RDQ2lmYUhodHdreGRzXzU2bURHQ01XRzhjclNiRmwwYTlZalQ5REE?oc=5",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRTZCOGMyN2liN1QtdTRrVHZvbWZ1WkFBdjQwSnJCa1JkZXI1Q3NKc1lPTG9xQjFVOEQybE95cEExcmczODBSTFZmMG1ZY2pqRnVuRlM4WW9BcUQtaTRndTJVc1pvYlpCdS1QRFlhSkQ1Ymtsdll0T0tiMmhYZnBqX3pDU1hKYWJZV2VfeWNYWExqdGVtR3RrOU00MFc3RThfX2JrV2UtVUFOY3ZPWFJR0gG0AUFVX3lxTE5mT2h6ZzNkSkZDTDJwTlRUMEVRMUcyUlp4WmJNSDFQdVYxVzRiWHp6RkQzaXFSbjVzTXVVOTlndHg3TFRHcWYweHFHY09nTGFWSnJnRkM0YTZObjcya0JoUTRXN0VkMlFoMUMzemo3TkJMSlpUa0UtWHdDZGowUldMSzFZT3BkVWxFRDMxQktUbDZNNFVOeUdtU2ZVaTZpVkUzMFIzQ2wtTnBxR09JT0xGYlhGbQ?oc=5",
    "date": "2026-12-11",
    "target": "400",
    "stop_loss": "",
@@ -228,13 +311,13 @@
   },
   {
    "broker": "ICICI Direct",
-   "title": "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUEtEU0hmb3E5am10VGw2QzFWdllGc2NZNkg0T05jRzQxczMyNVdfQVVEMlY1Ni1EZjhaUG5lZ281RGVRSkl4VVFrc2hMX180US1mU0FUQlVwbEZyRkhCbTh6dzJXamFwRmFDalBjOHBPbWVyRXAtUmtGOVhLUEgtQkM1M2V2R2J1SUV3eWNfdXJ0Qkt3YmtmeExOQWZlbGlIMzk2VVhEcFZuSHlrdmlfVDZjWTc2NG1pbC03NEl0VjkwbUdvNUpib0w0SDZQVXN2RG1wOGl6VTBpRnFoMnYzSWVxNXhlblphSmtqdFZUcWcySExnUjFSVnVwTGZtTUZCanNDa3FtZ9IBjAJBVV95cUxPTDVYNnh6d0RvcE1BbzlROGJIZUc4Wks3Y1VxOTV3emNKOWRIZ0piZ1N6VWJfaHZMbTBrVW8zamtlMWlES0dHc2paZ2lMODBKYkxkWHpPdjg1TW1VRlY5eWxKUGtOU1pFVE91TmtJR3NuX3F0NEFyTEd5RUNHc2E1VEhrd3ktMjZnZ01Pb3FYVmlwM2cwTkx1XzBiZlViWXBlVnFUa1ZZSzFxU1lGenJ6SmpRN3FkaWEwTGlkb3ZIYUNwWU8tN0hLcDVTOXZLSUR1MnJRUDdNenY2Vy1Sa1ZzUXNIXzFFQWE4bHhSUnpyRzU2MEZJQ2xZdVRDbFpxRV91bWlKclRRWHdJMUYt?oc=5",
+   "title": "Buy Brigade Enterprises; target of Rs 885: ICICI Securities",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGNWV0F3VVhZczRnNk5LVGFVdVRCNC1hOXY3Qi0zZXBINlF6X2I3RFVwMGx4cE9sSHJSZl9EUl9US2ZnU0xfLV9tMUREdHRXNm5XS0U5M0xRV1h0QVBueHNSc05qWU1TWE5TNzRyd2FZVXVibDFYOFhGVU9CcXhmREUtV083ZTdyMGNkOE1GaDk2ME9sU3dPaFExMXltZGQ2cmk5TWM5MnZDWmVZR3owZVlZZWFSdDNpMkloSA?oc=5",
    "date": "2026-12-11",
-   "target": "",
+   "target": "885",
    "stop_loss": "",
-   "period": "6 months",
+   "period": "",
    "call": "BUY",
    "stocks": []
   },
@@ -255,8 +338,8 @@
   {
    "broker": "ICICI Direct",
    "title": "Buy Brigade Enterprises; target of Rs 885: ICICI Securities",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGNWV0F3VVhZczRnNk5LVGFVdVRCNC1hOXY3Qi0zZXBINlF6X2I3RFVwMGx4cE9sSHJSZl9EUl9US2ZnU0xfLV9tMUREdHRXNm5XS0U5M0xRV1h0QVBueHNSc05qWU1TWE5TNzRyd2FZVXVibDFYOFhGVU9CcXhmREUtV083ZTdyMGNkOE1GaDk2ME9sU3dPaFExMXltZGQ2cmk5TWM5MnZDWmVZR3owZVlZZWFSdDNpMkloSA?oc=5",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdE51WXhUeUxRLVljZXRhRDdXT3M2R2E0N0RBNG42MXloRmdYTVZqWkJYZ3VhNnQzeG9GR3RERmt1Y3oydWs2cjFwX3ZkM1djLVFXeXVzVkVNMXN2QWo4RGtsRXJhMzhFRmZqSkpyck1TLS0xZWliek9Lc1FuZ3puVEduYjliTkRicVp1Q0tUNGpQRjJrZXFiazc3VDVsdXBUNG82QlQ3bkZMWEQ1OFhSZXlfNkZ1QVljeTV0M3REQkHSAcYBQVVfeXFMT2hwQ19CRERKdVdJRlp4ZDlEOXFHOHIxeVFGdm5FQzB6TWZoQm1VdEpUdHRKS3VTaUt2aXRXMU9VMGJMT2VmZmc0VDRiVlM4cGg5VFI2NWNfRmF1cnlwaE0ydXlERkU4VnVibDA2a2dRXzhGYk9uOTJCRVAyZjNsRVBidjhmVWxRb2g0dWRBcHBrY05fZlcwZngzZGJrM204b1d6NlZSRUhGNzlqZ1F1S2c1YXM4OXFNcFc0M2hPb2xWVmtCaC1B?oc=5",
    "date": "2026-12-11",
    "target": "885",
    "stop_loss": "",
@@ -266,13 +349,27 @@
   },
   {
    "broker": "ICICI Direct",
-   "title": "Buy Brigade Enterprises; target of Rs 885: ICICI Securities",
+   "title": "Nifty may rally 16% to 30,000 in 2027, says ICICI Direct; SBI, HCL Tech among 9 stocks that could push the...",
    "source": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdE51WXhUeUxRLVljZXRhRDdXT3M2R2E0N0RBNG42MXloRmdYTVZqWkJYZ3VhNnQzeG9GR3RERmt1Y3oydWs2cjFwX3ZkM1djLVFXeXVzVkVNMXN2QWo4RGtsRXJhMzhFRmZqSkpyck1TLS0xZWliek9Lc1FuZ3puVEduYjliTkRicVp1Q0tUNGpQRjJrZXFiazc3VDVsdXBUNG82QlQ3bkZMWEQ1OFhSZXlfNkZ1QVljeTV0M3REQkHSAcYBQVVfeXFMT2hwQ19CRERKdVdJRlp4ZDlEOXFHOHIxeVFGdm5FQzB6TWZoQm1VdEpUdHRKS3VTaUt2aXRXMU9VMGJMT2VmZmc0VDRiVlM4cGg5VFI2NWNfRmF1cnlwaE0ydXlERkU4VnVibDA2a2dRXzhGYk9uOTJCRVAyZjNsRVBidjhmVWxRb2g0dWRBcHBrY05fZlcwZngzZGJrM204b1d6NlZSRUhGNzlqZ1F1S2c1YXM4OXFNcFc0M2hPb2xWVmtCaC1B?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOR25UTWNoTVFueGhIaVZka3dVRGFRWm9hb1pqcm9ENlM0TWpleUVSWGpxRFYzcVlrbTlFRi1jZXlPbnJVOHA3NWtnc1hFR0pTN1hYNTUxX3BDaENTa05KNlNnQ3hYUHM3OGt0Z0s5RE1NTlR5Y2xWUGRJTGNXZ0tpczloV2dtaC1sR0dONkctSTNWX0RfdDdOMGM1QW1nNm5tWEl5UXBEWWEtbng3bXVHaVE2OTk1UHJvQ0RzN0dpRDNrNkZrbGJTZ0NvbWRjX2JEMVlsaFVtM0xzb1dVcVJwVWRrNVpCZTdmUWwyeHlIY1paajU1WU96ZlY2WjRsbTh1c3o4Z1FfMlNQZjNsWFdtbtIBlgJBVV95cUxPeC04ZGxFY01tWExIQl96RXlCaTBXWF9ROHFRY092blRUdmw0YnVINHMxcUo5TkV1YS1EdkF1Z2VMWFBNdTN3Z3h5dTRZV1hHWVFXMWd2b1FkYnkwZFpLU2N1R0hmUGZfV3ZNUV9GVGJ4U25zZ2NveFdoZDBnMTZ0eW00YnRvd21nTTBxenU4SWRfdU9TX1JpWV9WNmNzOHljUy05eWpybkFxdHA0ZFFJdWJxYnFsY1J3eGY3Q2h5eElTbjVoQnJ5bmJiV1Nkd3pMMng5eldMMkY4d3BMakQtQjI1Q2U4TXNSU2U5ZGE5OWs3b3AxR3diWko2c0JLRHFLdTlWeDM3QmsxWGtqb3lYR2hfeEZXQQ?oc=5",
    "date": "2026-12-11",
-   "target": "885",
+   "target": "",
    "stop_loss": "",
-   "period": "",
+   "period": "12 months",
+   "call": "",
+   "stocks": [
+    "State Bank of India"
+   ]
+  },
+  {
+   "broker": "ICICI Direct",
+   "title": "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUEtEU0hmb3E5am10VGw2QzFWdllGc2NZNkg0T05jRzQxczMyNVdfQVVEMlY1Ni1EZjhaUG5lZ281RGVRSkl4VVFrc2hMX180US1mU0FUQlVwbEZyRkhCbTh6dzJXamFwRmFDalBjOHBPbWVyRXAtUmtGOVhLUEgtQkM1M2V2R2J1SUV3eWNfdXJ0Qkt3YmtmeExOQWZlbGlIMzk2VVhEcFZuSHlrdmlfVDZjWTc2NG1pbC03NEl0VjkwbUdvNUpib0w0SDZQVXN2RG1wOGl6VTBpRnFoMnYzSWVxNXhlblphSmtqdFZUcWcySExnUjFSVnVwTGZtTUZCanNDa3FtZ9IBjAJBVV95cUxPTDVYNnh6d0RvcE1BbzlROGJIZUc4Wks3Y1VxOTV3emNKOWRIZ0piZ1N6VWJfaHZMbTBrVW8zamtlMWlES0dHc2paZ2lMODBKYkxkWHpPdjg1TW1VRlY5eWxKUGtOU1pFVE91TmtJR3NuX3F0NEFyTEd5RUNHc2E1VEhrd3ktMjZnZ01Pb3FYVmlwM2cwTkx1XzBiZlViWXBlVnFUa1ZZSzFxU1lGenJ6SmpRN3FkaWEwTGlkb3ZIYUNwWU8tN0hLcDVTOXZLSUR1MnJRUDdNenY2Vy1Sa1ZzUXNIXzFFQWE4bHhSUnpyRzU2MEZJQ2xZdVRDbFpxRV91bWlKclRRWHdJMUYt?oc=5",
+   "date": "2026-12-11",
+   "target": "",
+   "stop_loss": "",
+   "period": "6 months",
    "call": "BUY",
    "stocks": []
   },
@@ -289,18 +386,16 @@
    "stocks": []
   },
   {
-   "broker": "Geojit",
-   "title": "Motherson stock: Geojit keeps Buy rating, sets INR 190 target",
-   "source": "ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObjNNVGFUSzNYRG9GR3hNM3FnWWl3TUFYTUpLTHk1aENERklYUzFtcDZtYVVxM1BTQjJjLWlkWVZmcm9WWE1iOHJtODFoRHdXSGZETTVoOTMtVFhRSEFOdmktaWJMMjN4N2hVRVhKNnEyem1RM0tzZDhvZkN1V0NReEhWSElQQWZvd0dMOGUxOFo4WFVNQy1QS20zWjBLUmFyNVpyTHl3V3pzaXJ3azlkS21sZ1dtMGY5dFE?oc=5",
+   "broker": "Anand Rathi",
+   "title": "ANAND RATHI SH N STK BR L Share Price",
+   "source": "Upstox",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BZzQwakc0bTUzVFVoUTQ4Yk1KTGYzcDNOVnpBa2k3ZzhrSlNRWlNMbHZ0azhldVozaTl2WnltcFpDdHlWcWhMbTFPSTZ0Z0FrUGNiSFhNOHVMN0FzSGVSckk1VEF3SDJ6NEw5NXFUQ2FIdw?oc=5",
    "date": "2026-12-11",
-   "target": "190",
+   "target": "",
    "stop_loss": "",
    "period": "",
-   "call": "BUY",
-   "stocks": [
-    "Motherson"
-   ]
+   "call": "",
+   "stocks": []
   },
   {
    "broker": "JM Financial",
@@ -329,34 +424,6 @@
    ]
   },
   {
-   "broker": "Religare Broking",
-   "title": "Stock of the day : Bharat Electronics Ltd by Target Rs. 446 - Religare Broking Ltd",
-   "source": "Investment Guru",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWW5iZHZmdnhYTTBWRlFmTEw4TkR3ODkwOUxYRXBLWTY1bVpJNElYU2JncWkxXzE3Xy1KaVBHSkRLREVkdFpzdk1DeGd5ZkZXcDRnSlpOLU8tdUkzaTJHYVgxODVYdW1adDE3VmFUcG9UWWxhTUQyLXRoV20ybDM4LU9tX0FEMXE3bmM0YUI3c1dNaGU4bzNSS3JhNU94VENxMFF0aFRKZ3l5bGRLdlQ2aFJuZV9WU1F0NDFRVlI0OUNQOWR4Zzh3?oc=5",
-   "date": "2026-12-11",
-   "target": "446",
-   "stop_loss": "405",
-   "period": "",
-   "call": "",
-   "stocks": [
-    "Bharat Electronics"
-   ]
-  },
-  {
-   "broker": "Religare Broking",
-   "title": "Trade Idea of The Day - Bharti Airtel Ltd Target Rs. 50 - Religare Broking Ltd",
-   "source": "Investment Guru",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTy1LQW1HVnVDSGFOcmFaZjJLekl2M25sb252ZHVMVEF5aWRHeUhhZmhpalp1OG85Q3gzUHUxYmhLenZuMWI3LWszaldvdmZOampBVmlYZElOekRUcG5oa1NaQWw3aU85bGg0VnZmcUduclNtblh3aE9lRE5tajVzMmRVOVV2TWR2ZEVGanY2bTFISHlqYmV1ZWlTVHJPVmt4Ql9TQS00MWlKazZZcnhoeGdQdEJhNnJaN1pMZnYxNWYwWGli?oc=5",
-   "date": "2026-12-11",
-   "target": "50",
-   "stop_loss": "10",
-   "period": "",
-   "call": "",
-   "stocks": [
-    "Bharti Airtel"
-   ]
-  },
-  {
    "broker": "Edelweiss",
    "title": "Edelweiss Fin Serv Share Price",
    "source": "Upstox",
@@ -366,6 +433,18 @@
    "stop_loss": "",
    "period": "",
    "call": "",
+   "stocks": []
+  },
+  {
+   "broker": "Edelweiss",
+   "title": "Buy Edelweiss Alternative Ltd For Target Rs.2,550 by Motilal Oswal Financial Services Ltd",
+   "source": "Investment Guru",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3kteEJNODBERVZ5VkkwdHV4Nm5jcUI5YkJya0VUWmNLWEpLTHdKZjNUZ1Q3RDN2djJDdFpJZ0lEVDNpazZ2QWYxbFV6dG45Q1lncTV5Q1p4OFFrb2M3QXd4dzd3REZPb2g3X005eU9kcGpBSEIyUTVyMUc3R0cxN3VxSmthVldXdnZFdm9mMmFmOVFKX3hqd2JKN2ZYUGluYmFlaTc0MXhUbXByN25TSTY1dFBNUGliV0NReUJGUHU3eXlyd2tkRGF6Y3pHVnVYYjZiRg?oc=5",
+   "date": "2026-12-11",
+   "target": "2550",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
    "stocks": []
   },
   {
@@ -406,6 +485,18 @@
   },
   {
    "broker": "Motilal Oswal",
+   "title": "4 ‘Buy’ recommendations by Motilal Oswal with 19% to 39% upside potential",
+   "source": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3BobFM3djhjTWw3T2lBM3Y0bnJsRUdlZUhrbzJEZHRoT2RBc0w3X1lzNUQ5UVZFRFNMeFphTWNzUW1rVFlQRE55VFV2Y1Q4eHROOXhndDhxWHo3aVRCVGl1UG1mbmRoUG1FMmhoVDRQQkVOSV91RmdjTzRaNE1EVy1SS3ptcVJrZnBja3VIZGcxRkhLZGc1UzM3RVBydFAwYXpENWU5d2dXMlFUMHRxUlJJazg2djEwUGfSAcABQVVfeXFMTXhqRlF3MWJHbUNVZGlrMktWTGNRaTN3UjdXdHpMdFA5NFRXTlByR0hHdE1YdE13UV80cTRXaVhVRlN2cnFoN3N2d1poSjFtMzRiaUJLQkNvWFhxakJaQVVFamgyQTU3RjdjRnFhOGE5ZnhsbGREM2tLaHRIREhlbmRUcm9Fd04wOGhfZFVwd2tPdm15bXg5QWdjWGZPbDJIZG1aTlpCZnJtZk5INnpJdVVROXRXaUdfSVMydjgza0FY?oc=5",
+   "date": "2026-12-10",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Motilal Oswal",
    "title": "Buy MAX Healthcare; target of Rs 1350: Motilal Oswal",
    "source": "Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSmNkenYxTDlXdFM0aEJnV0FfMGEtLUROOG80RXp1UmtjMDVUMlE5MHBMc2xzMnVQVTIydUp6NmtXaXYxNkVVLVlBd0o1Sl9FaVprZm5KbFYtTms0X0RNQ0gxOVROUnJqdFpsaWEyTzFHbDFsRVlGZnI3eWtBR2Q1b2R3S3N6OUxqdkktczNnQ1g4c09BVG5iVjY3WVRWbXJwb1BZSWhRUEVuaXI4UzB6c2xsdGfSAboBQVVfeXFMTzdyY0pzTFE4MVpzTnlNMThabnlGQkwxUXVORHB2ajkxWHZrU0p2NXNXTVpnck1SUS1uSnRsbFdub2NSaHpkS2E1TDlpYlVIenEyQi1xaTFvUWlmT0d1bjNzblVINkU3bmJZTGVlTnFrb1ByY19HbkpYTnNibG1xNkdyM0dNTnBMRHdveGE2RURwYjNPRmY2N1RLOEhrUXBEN1otdU5UYVJHVTJqS2J4MGMzUThLMEFZSlJ3?oc=5",
@@ -417,18 +508,6 @@
    "stocks": [
     "Max Healthcare"
    ]
-  },
-  {
-   "broker": "Motilal Oswal",
-   "title": "4 ‘Buy’ recommendations by Motilal Oswal with 19% to 39% upside potential",
-   "source": "The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3BobFM3djhjTWw3T2lBM3Y0bnJsRUdlZUhrbzJEZHRoT2RBc0w3X1lzNUQ5UVZFRFNMeFphTWNzUW1rVFlQRE55VFV2Y1Q4eHROOXhndDhxWHo3aVRCVGl1UG1mbmRoUG1FMmhoVDRQQkVOSV91RmdjTzRaNE1EVy1SS3ptcVJrZnBja3VIZGcxRkhLZGc1UzM3RVBydFAwYXpENWU5d2dXMlFUMHRxUlJJazg2djEwUGfSAcABQVVfeXFMTXhqRlF3MWJHbUNVZGlrMktWTGNRaTN3UjdXdHpMdFA5NFRXTlByR0hHdE1YdE13UV80cTRXaVhVRlN2cnFoN3N2d1poSjFtMzRiaUJLQkNvWFhxakJaQVVFamgyQTU3RjdjRnFhOGE5ZnhsbGREM2tLaHRIREhlbmRUcm9Fd04wOGhfZFVwd2tPdm15bXg5QWdjWGZPbDJIZG1aTlpCZnJtZk5INnpJdVVROXRXaUdfSVMydjgza0FY?oc=5",
-   "date": "2026-12-10",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
   },
   {
    "broker": "Motilal Oswal",
@@ -505,46 +584,10 @@
    "stocks": []
   },
   {
-   "broker": "Angel One",
-   "title": "Angel One - Capital markets winners: These 9 stocks delivered gains of up to 83% in 2026; do you own any?",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNmpDYXlKSWltNzREVlNWelJCZkZwaGxkNWdpM0JDWXBTbnczMXFSTE9LYUE2a21HM2JzSEhZNkVlcllPYUpJUzR4S3JVWWNjNDk3Qk9FR0dkWVNCamNnSWhnOURNYUtfckl5MzlreWxtNE5xQmxNVEMzWVJkRnMwLUVzQWZEWHp3M3E2Z0llQzJDYk5LSXk1cWpMWksyNmhWYTE2VnJ5TDJ0ampfMkFmOUhtZEh6cks3R3Y3cmF0d1lwVGVkTW1wd0J5UlROUkEwWWpiN2JpREVIZHV6T29DVkFTb3NPeV9VR3lUa2h3ZU15TXlCcU1GRkxmcEVBREpI?oc=5",
-   "date": "2026-12-10",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "",
-   "stocks": []
-  },
-  {
-   "broker": "Choice Broking",
-   "title": "After a 20% fall in 6 months, Choice Broking expects a 39% upside in this newly-listed stock - Do you own?",
-   "source": "ET Now",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQm5mVWFibmF2MExaUXM5MGlWUVEwcVhaT2l5NGpjUUNYQkFsSW9KRjNtbFVWUnV5czNPaWdnNHNkdmRrQXNXUEliS2ZsRG42YUlkSmlxQUtxWFRrY3FRaWE5aDRiUkZlbnNTZEpsU1gwd2locmFmM0R2T3pJY2hLc3dsWWlQLS1RSzJnbGc1MGpoU0pOQjV1SE12VTNfQUpGcGNYNE82UUpDVk4yWHlwbTY2eHVYd0Vvd1JtbXJ2SmNSSXBLOEJvY1RyamhFZFlSZG5RYjk0ZkZZeDAtWERFY19BRDR4ZXPSAewBQVVfeXFMTkdidGxEZkgwWkdTam5JeVFURERwb3dfWmRKUEpMcTg5NHlGVE5CTUZwM1puQzVjWGhsbTR4dkhRb1JZR1E1TWJlZDNkdlJYTU05elpWQjMtS2YtOFBnNFFZSUp6c1otbEtRRFZpY2lpbTlQZVJEWFhucVc2ZEZNUE9TVEY2VjM3dUlkUW80MV9UZ2tWVmpBU0ZQdkM5NXU1QnhtZnRwV2FvcTA1UXJlT1RtM0JNbk9YcmZCU3R6bEV6b0lHMnhhWlNBX1Y2a3ViV3BoVFBuMmp1bFkyekxXSjdHc1d4amJsanRHeWE?oc=5",
-   "date": "2026-12-10",
-   "target": "",
-   "stop_loss": "",
-   "period": "6 months",
-   "call": "",
-   "stocks": []
-  },
-  {
    "broker": "Nuvama",
    "title": "Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list - New Year Picks",
    "source": "The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSFRGRC1HUVVJMThBWTJmRlcwRjJCOURNUmJGYVR5Vm02SXBtTlZELS1KMzB3Q21KajJ3QmVZTmhKaTBKOXE1QzFMZXpiQVVpSDRzRE9SdHRMLU5takNsMEwzZC1waVRQQ2FpYVVrVmN5VUlaWEpQaExpYnVNTk12VUtBNXJMemtoZXBiQkFBVjAzc21YbWhFdEdoNDFIT2MyQUVSWUVNLXUzVThvQjFZc0llT2VkclZ4TEdyT281SXhyelE0LTZSUzVoei13UldwS1dMNWtOa0NZa0FsckVHUU50cXhGZW4wOW1IbmhSa2FicjNNdnc?oc=5",
-   "date": "2026-12-10",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "",
-   "stocks": []
-  },
-  {
-   "broker": "JM Financial",
-   "title": "JM Financial Share Price Today, JM Financial Stock Price Live NSE/BSE Updates",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkVfYl9zQjkwdkxBOTJObklVaDNGOE1XUHhoX0xIUFhabG44UUc1ZlJLZmpxNjctOWdqV2xmdWE0bWdzOXFvUXl3TGh6M1ZUT2lQTGN3aUh5Yk1fVS1HV3hsbEd1YkppOVNuT1VxZVNOTVI4emhRLUMydGRfOEJyUGJqWkFXWTA?oc=5",
    "date": "2026-12-10",
    "target": "",
    "stop_loss": "",
@@ -590,18 +633,6 @@
   },
   {
    "broker": "Prabhudas Lilladher",
-   "title": "Buy Samhi Hotels; target of Rs 217: Prabhudas Lilladher",
-   "source": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGRQOW55V2NteUJoQXplMk40SzlLZHowaWNNZDdhQ25VR0dFUi1FSzBtS0pZQUN6QmNTTndINmtXUnozQTRuNEU1TTlva29obDhCbEpVUHdYSmVTZkNJMENDUzFPVkM4dlFUNG5BTUpya2N1Ny1paU1lRkp0WVhaYUFjbjNmR2hqMEdfQjR6UW44M0FlcTF0QVd2S3pZa2hNR2dYdndDVER0YUp0RmxKdzZQZEtSSEtU0gG-AUFVX3lxTE1BVzVMLWRCcWRKRnVINmtKZEdsZU51d0hfR09NQUFGWTBXMmZibnlxTWl6THpBY3ZQMHV3OG1JQ2xScXp0OERuVWJLNWl3YTBuSUVLM0M1aFVPT3gwV1NKVUxBei1hMG9JWjR3UkNNNFBuMmJuQUFlZGlYaC1JZG5NdWYzYzFjQnpab2JoOXdLV3RULXRXSnZIOVBWcmdtLUVCanVNUlJINGtoVnIyVGFsaVhYcFE4QkoycFdKaVE?oc=5",
-   "date": "2026-12-10",
-   "target": "217",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
-  },
-  {
-   "broker": "Prabhudas Lilladher",
    "title": "Bajaj Finance Share Price Target Raised to Rs 1,250 by Prabhudas Lilladher Stock Research",
    "source": "TopNews",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdLckZCd1pZV0hiVmsyeC10SV96SlozWXFnV0FCaUlvdmUwdHNHempYTlhSc1RUWHJZNXlpa2VPTWU0T2RkclFwalJIOUI5VlBoZWJ2VWVYV3RiT2RIU2tKalRTLURuUHB0UEgzVlNBTXRZN2pfdjdqT3dJTENlVTVtbXZFaG9QSFJTalZ6V2lFWlJ0N2M0bzNMU2ZBaHVpZmZmbGZKSUZpQkd4R3c?oc=5",
@@ -615,18 +646,16 @@
    ]
   },
   {
-   "broker": "Motilal Oswal",
-   "title": "Fortis Healthcare: Gleneagles Healthcare Deal Strengthens Growth Outlook, Says Motilal Oswal; Check Target Price",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVFRTNF94UlVvZHdKUi05TnJBbS1FSjNYejZWdk1zeE5qUzlES0pwd3FYQUUtVDJvVWVaVHZENVh4M0tLSDlrUERQVF9COEtGNnJkYmJKd01ENjJRcHFDOExCUi1Ma0VHTjN6MkcyMG1UUFFESXBuUXcwSDFvQnpmbVZMSjZOeV9UWHEyRlUzUjZJelFaTThHZTM1M1lBUkh2alp4ZUFNUS03bGJvSGctMWEyU3R5dkZhT3oyOGs2dnZhOTU3Y3pEcF9xSEg5WU5BQ1RjbTdhcEZDY3lvdWFEVzgybHdVQ01Z?oc=5",
-   "date": "2026-12-09",
-   "target": "",
+   "broker": "Prabhudas Lilladher",
+   "title": "Buy Samhi Hotels; target of Rs 217: Prabhudas Lilladher",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGRQOW55V2NteUJoQXplMk40SzlLZHowaWNNZDdhQ25VR0dFUi1FSzBtS0pZQUN6QmNTTndINmtXUnozQTRuNEU1TTlva29obDhCbEpVUHdYSmVTZkNJMENDUzFPVkM4dlFUNG5BTUpya2N1Ny1paU1lRkp0WVhaYUFjbjNmR2hqMEdfQjR6UW44M0FlcTF0QVd2S3pZa2hNR2dYdndDVER0YUp0RmxKdzZQZEtSSEtU0gG-AUFVX3lxTE1BVzVMLWRCcWRKRnVINmtKZEdsZU51d0hfR09NQUFGWTBXMmZibnlxTWl6THpBY3ZQMHV3OG1JQ2xScXp0OERuVWJLNWl3YTBuSUVLM0M1aFVPT3gwV1NKVUxBei1hMG9JWjR3UkNNNFBuMmJuQUFlZGlYaC1JZG5NdWYzYzFjQnpab2JoOXdLV3RULXRXSnZIOVBWcmdtLUVCanVNUlJINGtoVnIyVGFsaVhYcFE4QkoycFdKaVE?oc=5",
+   "date": "2026-12-10",
+   "target": "217",
    "stop_loss": "",
    "period": "",
-   "call": "",
-   "stocks": [
-    "Fortis Healthcare"
-   ]
+   "call": "BUY",
+   "stocks": []
   },
   {
    "broker": "ICICI Direct",
@@ -644,18 +673,6 @@
   },
   {
    "broker": "Angel One",
-   "title": "Angel One Ltd Sees Sharp Open Interest Surge Signalling Bullish Market Positioning",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmlhaDBEazNpMkxoNWFRdmpySUJONHhiOXpIaDZGWVhObmRLVVV0aXZTYWdlaTJQSjZCYUNDenp2aC1hOEVCLW5FSk5YQXpIS2pHaWhkdUI5REVUUkdXME9Vd180dXhsS2t3STg1S0pvYUhJOUxBUGpVUzFBZnlLS0ZfYlNCcGNLdHA4TEVtV3d5WFZmb09QdmM5Zm1ZVFpjTE10MDVjRHB5REtMSTBmNEUxRDE0MVJLYkZWdDNMNzRWSWwwYXE2YUxaaTFVMUVzTlZXQUtFcw?oc=5",
-   "date": "2026-12-09",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
-  },
-  {
-   "broker": "Angel One",
    "title": "Nifty Capital Markets index jumps 2%; Angel One, Motilal Oswal at new highs",
    "source": "Business Standard",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV3B1RDZLcmF5LUstbzFPcXFLU09BUEp0N2ZtaVc3MzhxSm5FZ3NLUGtDOFFoTi1lQmJYZWFyQTZ6bHVYWkVHbmVnV2Nic040SEFCcjVFX3NJWEtWVjdHOU9qNEM3WVBnT2JIT1VTbzhkOGROQjhRSDBoVDVNT2Uxa2ZnSXFMMWxzY3JtNFRWZlQxdU9ITHFBdWlabml2dTFyN2ROVTI5UUV6cVVVU2MweDNHVWxwQnpTc1hxbG9Nbnc0SEtuVGVsS1V0T1lRbzR4cUZycHp4dDhYYjd2WXfSAeMBQVVfeXFMTlV4VzRLRGx2ekhfcnNqMlFHYUczaE1zcGhzRzQ1WUgxNVd4YUVjTnZpOEltS1N0NDVaekVDVGpfWE9lVHc3eDhadTlJcnQxQThwRlNjNlRzQVFxaTJVY0syeTFNdnZtc19RYmZXUzB3aUFnV1pUSEVvRk40bmFZWnM3WkdQNXFpUURDQkpUb1FRS29tejBKSEE2N2EzYUlzTFVlZjQ2anJNS3lGNDJUY1ZZaUtzdVdYUF9sZ1RSZk9hZUtHU0ZtbFpLZmlBdmQxaVN1NURzTVB2SFJ4ZmdUcnRGcWs?oc=5",
@@ -664,6 +681,18 @@
    "stop_loss": "",
    "period": "",
    "call": "",
+   "stocks": []
+  },
+  {
+   "broker": "Angel One",
+   "title": "Angel One Ltd Sees Sharp Open Interest Surge Signalling Bullish Market Positioning",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmlhaDBEazNpMkxoNWFRdmpySUJONHhiOXpIaDZGWVhObmRLVVV0aXZTYWdlaTJQSjZCYUNDenp2aC1hOEVCLW5FSk5YQXpIS2pHaWhkdUI5REVUUkdXME9Vd180dXhsS2t3STg1S0pvYUhJOUxBUGpVUzFBZnlLS0ZfYlNCcGNLdHA4TEVtV3d5WFZmb09QdmM5Zm1ZVFpjTE10MDVjRHB5REtMSTBmNEUxRDE0MVJLYkZWdDNMNzRWSWwwYXE2YUxaaTFVMUVzTlZXQUtFcw?oc=5",
+   "date": "2026-12-09",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
    "stocks": []
   },
   {
@@ -694,20 +723,6 @@
   },
   {
    "broker": "JM Financial",
-   "title": "Dixon Technologies shares fall 6% as JM Financial downgrades stock to ‘Reduce’; sees 9% downside – check revised target price",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWjNtZ3hudG1uV2lvNkNKVTB5Vm01TzM3RjV3UktKQ3BlcGNSbXNYdl9vNllrMkd6eGtfaFhWMF9HNHN3V1Q4VTRfUXNmOGFBbHYxVk03QnRtbE9TUVJ4dTFTSGRUY2dVZk1WcG13UFhsWjllX05nWE5VYllweW5kZjdZenpxVGw2LUxCOENOMmVMS1JoNmhOeDRrcmN2SVA5Q1VTTmg1cEdycjJNd0tXRVJtQzBURkJkR0pjVzRRTFZNZldJVktmdFVjLUFGQ2Q2Nk03dDVvUmtmVEdwR3VuNTM2WUR1T0hFRHNVYWxyMngzWmQzRENiTThuRm1xb0d3elEyNDc3bVJVNUx5R0E?oc=5",
-   "date": "2026-12-09",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "SELL",
-   "stocks": [
-    "Dixon"
-   ]
-  },
-  {
-   "broker": "JM Financial",
    "title": "Dixon Technologies shares fall 6% as JM Financial downgrades stock to ‘Reduce’; sees 9% downside –...",
    "source": "Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX0tVc29rTjF6QlRwZVJlbVM1em0yZXYxWGlzSTNCM0RLeFhVNi1LRy1WWkJkUnNtODh6MTFqS0JmQmRiRnIxM09wWEIxYjF1ajdVZnBjSzNuZFFIYUgtYjA3TnZBTFBiZ1lzRUNHTVVqSTBNVEVvemFSNVhkMnFNbTJwTmQzQ3pYclRielRoVWczTzRFSzdPUkptY250Ry1RRFNsYm12dnlZZl9IQkRHSVRnSk8wZmpLakE1amhEWmdUbGFGQTlIQndmcHNQR2tKY1ZPbk94bksxMUhjcGRyN2RxTWhzTFh6eThKTTFSejRNSGhHTEFCNnppUmE2YmwySDlBclBURzBlTGxyaDYwRdIBlgJBVV95cUxPZndDcHhveWx2SXY1STRWakJSS0pacE5nTzgtTjZldlA3eks0WVQzZnJPN2VOYWtxUWFkdEh3TmE1aFVyYjBWUkRKWk9yekUtbmNDc3VMWGhtM0pOOVhhN25DVHJ0R29lTENoNExSdXRzdVlDOTExd0ZqSGlQdnQzRGdxeFRkSkJ6RnNrcEJQS09vcUpybTl3ajk0LXJqeml4V1dKTTdfTmk5TWdlTnFsVmxFMUg0SHRvX1ZqUGNKdG1BcUFUWnByNnZ4VVlabjREMlJQLVRjTkFieHlpbHIxb0JlWnhZZk9vNS16X2RZWEkwck5NM2RIR1hqYjNBM1BzVmtEUHBISGlvVEY1ajZRb09NWERIQQ?oc=5",
@@ -722,23 +737,9 @@
   },
   {
    "broker": "JM Financial",
-   "title": "Dixon Technologies shares fall 2% as JM Financial downgrades stock to ‘Reduce’; sees 9% downside – check revised target price",
+   "title": "Dixon Technologies shares fall 6% as JM Financial downgrades stock to ‘Reduce’; sees 9% downside – check revised target price",
    "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNN3hXNFpvdkJDMkswQWdrY1VyZ0UyeWFtVWwyYkdMZUd6YVMwMDJ3VTUzQWRwazJmSE93cm9DUnZGN1ZYN2NlbGZqODI1OXJFcDhqcUNTRVhKS1k5QU9XVlBaTGR4Si0xSVhHMDV1ekNNbU9nX3NJTENrY19jZVJkMjhRdllmTmdGS0dMcjY0UklJVWY4cFd1VXVCalVCSVRfaEtUQURZWjJGQ2w2V0phRjhQcUNFYndJMjM4bkhONEhfaG5GcnhzMVNKM1dqUWc4WGpCZWowb0lHVVZESzQ4WFZhRkdRNUhmVDV0a3R5RXlrdExVNE5mNW40NnNZZy1ObEpFZDVfUFRUelNRSlE?oc=5",
-   "date": "2026-12-09",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "SELL",
-   "stocks": [
-    "Dixon"
-   ]
-  },
-  {
-   "broker": "JM Financial",
-   "title": "Dixon Technologies Shares Tumble 6% As JM Financial Downgrades To 'Reduce', Slashes Target Price 16%",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMDlaTnM2YllOblNid3lnT1dLSjEwLXQyZ3lTVENfRmtjLVItRHBnNGxuRVNxZUZrYkc0ZzBTemUwRnA4ZW1jVlE5bnpkLXplTWxYN1U4c0lnZ1BoUTJvYzRIWWZTSGg0RVRvd3AxRVVJbVpZejJlWVF3LXBVdjdUWkt0cFAxYTc2OUpBVXlZR3Jlcm4zTjVYb3J3U2hUbHlUdVY0SWRCcG9tcHZPTU9JaVRqWW42ZG9HVmV3TFpqRDZQU3l0MUw3cXRid2FJX2t3dkFSckVQYWF2bW5iWEI5a2hYQUJFdzczYnhJ0gHzAUFVX3lxTE9pMk85VzRyX3RaTkQtR21pX1FENE1WWmlfWkYyZHRweFdSVlkzMFR4UldCRG41UWlIRXJpLXBwaUhaVFJDUzFLN0dwUDQ4ZnoyNnhIVUVNaEdVdjY1QlltY09RX1lxeWF5bk93ckpTVTdDcjVjRjluZ0pYVHFfbnJKMkttOU45N2Nfdzh0VGZuMVdBaU5Bc2JzTlJPRmlvWHVVWUtvZ0hZejRMSlZoTWc1UDlKU2o3YTd3ZTE1YzRqMmJ0X1VXcTQwRkxoYU92Vl83bzViNzhXUlZwTG5mUDhrb0RmMHNPRTJXYUVwcmNzaVg2NA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWjNtZ3hudG1uV2lvNkNKVTB5Vm01TzM3RjV3UktKQ3BlcGNSbXNYdl9vNllrMkd6eGtfaFhWMF9HNHN3V1Q4VTRfUXNmOGFBbHYxVk03QnRtbE9TUVJ4dTFTSGRUY2dVZk1WcG13UFhsWjllX05nWE5VYllweW5kZjdZenpxVGw2LUxCOENOMmVMS1JoNmhOeDRrcmN2SVA5Q1VTTmg1cEdycjJNd0tXRVJtQzBURkJkR0pjVzRRTFZNZldJVktmdFVjLUFGQ2Q2Nk03dDVvUmtmVEdwR3VuNTM2WUR1T0hFRHNVYWxyMngzWmQzRENiTThuRm1xb0d3elEyNDc3bVJVNUx5R0E?oc=5",
    "date": "2026-12-09",
    "target": "",
    "stop_loss": "",
@@ -763,6 +764,34 @@
    ]
   },
   {
+   "broker": "JM Financial",
+   "title": "Dixon Technologies Shares Tumble 6% As JM Financial Downgrades To 'Reduce', Slashes Target Price 16%",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMDlaTnM2YllOblNid3lnT1dLSjEwLXQyZ3lTVENfRmtjLVItRHBnNGxuRVNxZUZrYkc0ZzBTemUwRnA4ZW1jVlE5bnpkLXplTWxYN1U4c0lnZ1BoUTJvYzRIWWZTSGg0RVRvd3AxRVVJbVpZejJlWVF3LXBVdjdUWkt0cFAxYTc2OUpBVXlZR3Jlcm4zTjVYb3J3U2hUbHlUdVY0SWRCcG9tcHZPTU9JaVRqWW42ZG9HVmV3TFpqRDZQU3l0MUw3cXRid2FJX2t3dkFSckVQYWF2bW5iWEI5a2hYQUJFdzczYnhJ0gHzAUFVX3lxTE9pMk85VzRyX3RaTkQtR21pX1FENE1WWmlfWkYyZHRweFdSVlkzMFR4UldCRG41UWlIRXJpLXBwaUhaVFJDUzFLN0dwUDQ4ZnoyNnhIVUVNaEdVdjY1QlltY09RX1lxeWF5bk93ckpTVTdDcjVjRjluZ0pYVHFfbnJKMkttOU45N2Nfdzh0VGZuMVdBaU5Bc2JzTlJPRmlvWHVVWUtvZ0hZejRMSlZoTWc1UDlKU2o3YTd3ZTE1YzRqMmJ0X1VXcTQwRkxoYU92Vl83bzViNzhXUlZwTG5mUDhrb0RmMHNPRTJXYUVwcmNzaVg2NA?oc=5",
+   "date": "2026-12-09",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "SELL",
+   "stocks": [
+    "Dixon"
+   ]
+  },
+  {
+   "broker": "JM Financial",
+   "title": "Dixon Technologies shares fall 2% as JM Financial downgrades stock to ‘Reduce’; sees 9% downside – check revised target price",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNN3hXNFpvdkJDMkswQWdrY1VyZ0UyeWFtVWwyYkdMZUd6YVMwMDJ3VTUzQWRwazJmSE93cm9DUnZGN1ZYN2NlbGZqODI1OXJFcDhqcUNTRVhKS1k5QU9XVlBaTGR4Si0xSVhHMDV1ekNNbU9nX3NJTENrY19jZVJkMjhRdllmTmdGS0dMcjY0UklJVWY4cFd1VXVCalVCSVRfaEtUQURZWjJGQ2w2V0phRjhQcUNFYndJMjM4bkhONEhfaG5GcnhzMVNKM1dqUWc4WGpCZWowb0lHVVZESzQ4WFZhRkdRNUhmVDV0a3R5RXlrdExVNE5mNW40NnNZZy1ObEpFZDVfUFRUelNRSlE?oc=5",
+   "date": "2026-12-09",
+   "target": "",
+   "stop_loss": "",
+   "period": "",
+   "call": "SELL",
+   "stocks": [
+    "Dixon"
+   ]
+  },
+  {
    "broker": "Yes Securities",
    "title": "Not SBI, Not ICICI Bank: YES Securities Picks 4 Bank Stocks With Up To 37% Upside",
    "source": "NDTV Profit",
@@ -782,6 +811,18 @@
    "title": "Buy Gokaldas Exports; target of Rs 1000: Prabhudas Lilladher",
    "source": "Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMVNqNmFEV0pfVnRfcGJqQl9ubWk2X0w0TTFtWFp2ak1ZNGRhRDhyN3UyM19pNnZ4Uy1zM0VoNks5ZHJxTHNIQUtuX0F2QmNFZVBUX09ZLWJLS1RJWktHMzVubWoxaU5TQThDRTh2SkJ5WTN3aG5HcU84enM5UmRZU2JnZW5QYmt2cThJMGRMTnRPVW9WUnFXVGQ4aW9taWFpaHMxbjBvUEtXTV9mTkhVR0p3aThnNkhtM29ISDB0QdIBxAFBVV95cUxQRHBfby10YzZGR2puNFZIOWZYMjVPOWxxLXYzU0F3a01Bc3ZVaU00aTlKTHJJMkN3OTc2ZHN6ZE8xWGM1ZlNMOXFyREEzaHcxOGxuTFlsMEdvTVdhRHotdDhpOUJxV2ttU21wRGJuT28tU1diZ21FMDNnMThDVzZFR2pfcVAwRmRUSmtqR29WWVVLNXlqbXFXWXVpTWlfNzVTa3JjTnl2NjRaOEU0NVJXYnJBLU1wT2JENkRMVTR1UnhDV3Zx?oc=5",
+   "date": "2026-12-09",
+   "target": "1000",
+   "stop_loss": "",
+   "period": "",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Prabhudas Lilladher",
+   "title": "Buy Gokaldas Exports; target of Rs 1000: Prabhudas Lilladher",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlJ4a2NTX2RkUFM4Mzk1eUZpWVdNTTZZU01vSmhLcWd5QWdBN0VObS1RZXFtTTBxSk1aV3gxMm1FOFlaRXcxUm5fUXVyeWozY21BUkhOX3J1ZkIweU90WjZER0VFTEsySW12eVpoVGc2QkhYRVpxQlF1c2xjNWFUeVcyajR1VUlnd056MF9uQ1d5UW1MUUFBUGVka1FPNmpYZm9sRjE1UXJidm1HbmNJR3lpV3Z5emFpYzFkVVNn?oc=5",
    "date": "2026-12-09",
    "target": "1000",
    "stop_loss": "",
@@ -854,18 +895,16 @@
    "stocks": []
   },
   {
-   "broker": "ICICI Direct",
-   "title": "GAIL India Share Price Target at Rs 250: ICICI Securities Raise Target For PSU Stock",
-   "source": "TopNews",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHJyWFVyck9FQ3JOMi1PNkFweUxNWVVDVk9CRDFYc043Wk1sSG13UjRRVGJzbmo1LUZJWVZvVHNaOTk3YzZhbzF2LUwxTGhjazM1cVRNWmlieEowa0JLbGlPUzZCSlNKYjhlbG51SUVVOWtHTG54ck5jYkhpeV9PZTcwd3hZc19STG1uSW5MWTNwUmNEM1phMGlTWklJTThhTDlxTmx3?oc=5",
+   "broker": "Motilal Oswal",
+   "title": "10 big market signals for December 2026 & fresh buy calls from Motilal Oswal - AI frenzy cools, India roars back",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd0ZWcERZMzk4T0dLemQ5d0p2QVpTa09JV2szSG4wdGZ5Z3pqQkg2WG1oVm53Vl9aRV9YbmgzMk51b2M5UzkwQ1dSYXhKOUI2TVMwRl9MMXNkcVlkZ1ZOa0VDZjVqZHUxWmNqWW1BODZyNE5yWlRCVGlaVmVsbDR6RlZ4ekFiS3Z2allaR0x6bXQ3Z2taYUI3S2tEcEUwUm1mY25hRVVmclVNM1VpU3ZmSmpmR3NVOXlSYklEdHFra2lHTWV5d2NkVUhtZHRITmRPb0hCM05R?oc=5",
    "date": "2026-12-08",
-   "target": "250",
+   "target": "",
    "stop_loss": "",
-   "period": "12 months",
-   "call": "",
-   "stocks": [
-    "GAIL"
-   ]
+   "period": "",
+   "call": "BUY",
+   "stocks": []
   },
   {
    "broker": "ICICI Direct",
@@ -917,6 +956,18 @@
   },
   {
    "broker": "Angel One",
+   "title": "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklNU1FzVFhuNjFPVE82dk1nMldLRVNlYXh4aTZZTXhSY2pFLWJiVkp4VEFxQzJtVC1jdFlQY3VGOXEyc1pjb0FfTFN5ZjQ4c3FqSWNqdDdmaVBVcFdERnh2UTMzZXdIVmRsRlVub0xiWFgtOXJCV3RzSThRUGtpaWpCN1JHcVdQZjF2RkhSRF91Y01uYjRsUnppcmt0WE10RWRZRVp2MXN4YlRua1NvakJjUk1pcVlWNmRUVl9NSS1vOGdiZ2FlY3lPQXBCeFRKRF80SlVRWlFpeUZsekhGSGdUVVFBekZLZ1JFNUdYS0pPcjFyTWRpNThZb3RPWFpVVHdaYjhHRm1aNUhB0gGSAkFVX3lxTE1xajZpZFFValhwMlNSMVlDLTJQanhCeTUwVXFvZzNoakVXbVdQT3RQSkJUMTE4NlROVVlENjd6eW13TkJIbHZGTDlsSkQ0STVWNEItaEdSQ09xRWFoM3M0NmZTX05adzNfRkxNLUdsVDhlSktQeUR6Ukg3SUVKQnRHNU1xSEpIUDJfZFh5X09Da2RjNTZia2t1OUtpX1o1blVkTVBwZkg3WTNjNlBXRC10alRlNFhYZWZGYTluMWdub2RDaGMteHdiOHZ6RklXbjM2eUhuaDdkenkwVnZYTjZYREF4NW96LUNIYU1JRTlyZ1BXUnZURHByRmFVeXhHZjlvMC1RS0hudEgxZEFxLVczckE?oc=5",
+   "date": "2026-12-08",
+   "target": "",
+   "stop_loss": "",
+   "period": "12 months",
+   "call": "BUY",
+   "stocks": []
+  },
+  {
+   "broker": "Angel One",
    "title": "Buy Websol Energy System; target of Rs 88: Angel One",
    "source": "Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWthV3NqclBMSVJBNmJubDRySEszN3lVV0V0dnpsYzFTSHI1YjgtQTNoa3pTQkduTTltQTJuSk9KOXA3bjFCQUN2SUlhTFJjMnNmNHQ1Q284V2JDOU9qVUllYVNMclpBYV8xcDhsLTRqY3NNVWNjSnlDN2duQ3V1MnBYbm5hYXprbGFZR2NIcmg0VWxRcTFkMjFKRENkOVdPRUpwb2NPUEljYkJ5c3RUdGZXZ2HSAboBQVVfeXFMUFM5djJlc09PVGVsSFE0ZXc5X1hvLXJocFVka25oekdLY3Vldm9EaXVTV3dxaUNSWGxnd0FaRmZnX1Q2RmdUcEl1ZldyWF9EbmI4R3FhNnRIYUZ3R281WTVmcW9ieXhXQXc0RGR5U2lHSV9IWXBUTmdpN3dCbTBKeUxGV0Uxd3RfZ2p6dmF4RmEyZ0JGQXJRSGVtMlc4OWVVVVVIUHNPVFZEVGhIb2RRMmRwY3A4T1RXUzhR?oc=5",
@@ -941,14 +992,14 @@
   },
   {
    "broker": "Angel One",
-   "title": "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklNU1FzVFhuNjFPVE82dk1nMldLRVNlYXh4aTZZTXhSY2pFLWJiVkp4VEFxQzJtVC1jdFlQY3VGOXEyc1pjb0FfTFN5ZjQ4c3FqSWNqdDdmaVBVcFdERnh2UTMzZXdIVmRsRlVub0xiWFgtOXJCV3RzSThRUGtpaWpCN1JHcVdQZjF2RkhSRF91Y01uYjRsUnppcmt0WE10RWRZRVp2MXN4YlRua1NvakJjUk1pcVlWNmRUVl9NSS1vOGdiZ2FlY3lPQXBCeFRKRF80SlVRWlFpeUZsekhGSGdUVVFBekZLZ1JFNUdYS0pPcjFyTWRpNThZb3RPWFpVVHdaYjhHRm1aNUhB0gGSAkFVX3lxTE1xajZpZFFValhwMlNSMVlDLTJQanhCeTUwVXFvZzNoakVXbVdQT3RQSkJUMTE4NlROVVlENjd6eW13TkJIbHZGTDlsSkQ0STVWNEItaEdSQ09xRWFoM3M0NmZTX05adzNfRkxNLUdsVDhlSktQeUR6Ukg3SUVKQnRHNU1xSEpIUDJfZFh5X09Da2RjNTZia2t1OUtpX1o1blVkTVBwZkg3WTNjNlBXRC10alRlNFhYZWZGYTluMWdub2RDaGMteHdiOHZ6RklXbjM2eUhuaDdkenkwVnZYTjZYREF4NW96LUNIYU1JRTlyZ1BXUnZURHByRmFVeXhHZjlvMC1RS0hudEgxZEFxLVczckE?oc=5",
+   "title": "Angel One Ltd Sees Sharp Open Interest Surge Signalling Strong Market Positioning",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaWNJU1Zqc1pkSWNZbmt2UUNVNHBmSVFmaTZTUTgtWXJxNFA0YTlMRVNhYVZ0cnd5ZFlLZmxJbEFlTGJWdDFRaVJtM1NFSHJobVp5RXFrakRhSndwMU5RZUJHS0RmT3EzZmk0Z05QRGNhUTQ1akV1RlBUdDRVUkVBME95XzNZZTllWDJ3UUJGRjM1R2pNSG9RZ2FwQ3RlYkJkMGVqVmVUREFXSzZ4ZlVKMFhuY0ZkMDc1V21Sanlub0RZNjNIQnE2aWgtWE5oaWJkRVZ5MXdR?oc=5",
    "date": "2026-12-08",
    "target": "",
    "stop_loss": "",
-   "period": "12 months",
-   "call": "BUY",
+   "period": "",
+   "call": "",
    "stocks": []
   },
   {
@@ -989,9 +1040,9 @@
   },
   {
    "broker": "Nuvama",
-   "title": "Nuvama-Cushman & Wakefield JV launches Rs 5,000-crore real estate fund, expands beyond completed office assets",
+   "title": "Nuvama-Cushman & Wakefield JV launches Rs 5,000-crore real estate fund, expands beyond completed office as",
    "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRmU1aGJ3aXBiU255cFg2Si1MNzM1QTlLaUZoUzN0VHl1amhrYVdva0czOFptLThSTjNQRmZHWUlZSHctT2xEQlpVX0hrZ0VhSV9KbXhNVUdGbzNPY3kxMTlFd2NPRDNzaDlXY2JISUVxVEJWRWhaN1FHV09MQktubVkyc0hJZGFiMDV5SUp2bWdlbXF1VkttRWswX29fb0RkRWNYMHFianBzMXBNSGs0WDNtc0d4R1BpZnFqMWZ6RGszMHl4OTJCZzRQODJtUkM1YzNaQ0dXd1NVYmZuc3ZyN0pQRXJramtmNzl0bnZaSllFRXhjbU1sNURJbGJvaGViMl9mWXZJZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRmU1aGJ3aXBiU255cFg2Si1MNzM1QTlLaUZoUzN0VHl1amhrYVdva0czOFptLThSTjNQRmZHWUlZSHctT2xEQlpVX0hrZ0VhSV9KbXhNVUdGbzNPY3kxMTlFd2NPRDNzaDlXY2JISUVxVEJWRWhaN1FHV09MQktubVkyc0hJZGFiMDV5SUp2bWdlbXF1VkttRWswX29fb0RkRWNYMHFianBzMXBNSGs0WDNtc0d4R1BpZnFqMWZ6RGszMHl4OTJCZzRQODJtUkM1YzNaQ0dXd1NVYmZuc3ZyN0pQRXJramtmNzl0bnZaSllFRXhjbU1sNURJbGJvaGViMl9mWXZJZ9IBjAJBVV95cUxPSllfeEVZWUVWcHp0YUthTGpUZEtibjZqOWp4OWZJQ0wxSEppUnNxaUxOcE5YN1RZUXlMTU1kMzJRSU9PcTVlb0hsR204cEhzMEtwRk5hNmo0Wmt4ZDdRbjNwb1JQMkxyVzFlZ3RsMXVqOXpITjZvZXB2MFM0cEZNanprSVg5aXpiRXp2dzRxSU1SWm5MOWNhRnY2QzdlV3M0ZndGcFo5eXVuWDl2dXBURXU4M0I3RXBBVTVaRHRoek9QaVZkZGVzQkEwTU41NGcxWHdNRUtSMkduU3N6YVE4djdKV29zZGFQYm5zRmhrNHF5cDl0MVBuVVl6T0dTOEhOZGJNclhXNzhCVk5E?oc=5",
    "date": "2026-12-08",
    "target": "5000",
    "stop_loss": "",
@@ -1025,118 +1076,6 @@
    "call": "",
    "stocks": [
     "Tech Mahindra"
-   ]
-  },
-  {
-   "broker": "Motilal Oswal",
-   "title": "Stocks To Buy: Three Top Stock Picks By Motilal Oswal's Chandan Taparia",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeC1ITFAwMzZPMnZENmxrMEtkaTBYUXlyWWczMlloamlUeFJuZXVJUks5QU1RQ2dRZHhna3dfZ0taNVh4MnZRUk16cXpoc3I0dFA3X2pNcU5NN3pyNE9qSWdVY3RmU2RLRUs1enktbWVkQ0cyQWpKbDdIajVEQXJnaXc0eFJ4VnRrVkdvR0N3LThjR2JTaERac1hFUVNCUjl2TGtneE1qS1M3TXFFVFBPRU9XY9IBuwFBVV95cUxPR01SREpxUFM5bGFaVlh6SXBwOC1wYXo1NVp4Q2hHV21pTGI4UkNJV0VrQ1R0OEJlZUpOODFMaDhMSUxTRHhWbnNpOGFnMFVBTmMxdmxyM09Ud1N1TnRhY0FXTmF3ZWdXNkpQVGlQLWVtRXFDLWRtdk1IRzA4R29vdXd0b0RDNFZHVFRxNWg4dzBVNVg2ckFJcUZoM2t0NXBwc2pXWnBHVUlkWENtS01XejJEdHNxOC1od2M4?oc=5",
-   "date": "2026-12-07",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
-  },
-  {
-   "broker": "Motilal Oswal",
-   "title": "Buy Home First Finance; target of Rs 1200: Motilal Oswal",
-   "source": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaU1QMkxZbWlzb05aSmdlTmJvZFBRLXlCckNyT3c2emFlRDl4MllQZFQ3bjJKb09rZlpQZGJ0OFZNdnRPd0JyTk5rd01kSHhyVmVUY2lLZHduRzN2dzVyeFc1ZlJ4MmUtazl0VzZTVFJHRDI2TTNLRjlKMXRtWnNEN3hTRXUyVGtHdkJqV0tKQjdWM2JRRFFwNUhfb09mRFg0YjZLQTZwV0plMVo2eWRhMXAwQml0R0ViSGfSAb8BQVVfeXFMTl9DcEpaemtBS0lRVHZXbVdNSkR0Z19GZjJkNmtXX1BCcWo0TXhHeVJaazJfS1pqRk8zMW1RQXpETkxlMDFCa0JVdTh6Q1dmdkhKcGZhQjE3TDRPOVBjeTdhNmxhLWZGMVFmd3RtQ3pyQ1lXQ1lJX0NhSEhZQnVCSWM5QWtmenNFeHlqbG1fX2ZXQzY0eDE1XzhkNzVjdEItYm5Kc09sVUNza0llS3lsR2tuVlZlSVMwRWMzTWVETTA?oc=5",
-   "date": "2026-12-07",
-   "target": "1200",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
-  },
-  {
-   "broker": "ICICI Direct",
-   "title": "Buy GAIL India: target of Rs 250: ICICI Securities",
-   "source": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVm81N3F6eEktWGRzaUx2R2JiR2pRTVZTZ3h3b0Z2dGpQZmd4cHplM3NYLW9lc2RSTG1qSWtFUnBpNXRRNEVyYmxDRWMteWxCZVZ4cjFaVElfazJta1hVcXMxMGpmSjEySUx0QkI4WDVsTXBxT1NwMXJZNi02TE5oZUFoQjFjOGJYUHZXcmRKVzFnaWk0RkxsYm50SHdJRmV5YU1TQkxBV1hQTU13MzlKNjdB0gG3AUFVX3lxTE1DeC0zVkdDR1ZLWlMyZUdIQmlZVzEwendLM0V5aUdnX2lyeTlJcUhuY014bUdCSTF1Tl9ST21pTXJQVTk2NnZ4ZkpxcElBMXhMZTdEclB1cm9oMS1nakZqVGJpbGc4bUFaX291ODhjcXRDTG10RnlGelVYak1MM2Nlc3BkOFNuMkRHcGlIenp0YkRXUTEtVXVGQjRUUEg1NXBhTmp0X2tIVmxGOHBHR2hEeUNUUnRDYw?oc=5",
-   "date": "2026-12-07",
-   "target": "250",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": [
-    "GAIL"
-   ]
-  },
-  {
-   "broker": "HDFC Securities",
-   "title": "Nifty Target At 28,500, May Rise 10-12% In 2027, Says Dhiraj Relli Of HDFC Securities",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX1Azak92MVhhWDRqXzNWWTl2bEV5OGJXclh0cTdadS1laHdyOE5tZGdsQVVnTW4weTVnY0xPWVc4WFRTOFJLdlFzMFZ0QVp6U0k1ajM5R2lSQXBpdGNRTWNOeWRXTXEzLUE3N3JMQVNCREtjQnRZYUFsaFpQVTYtQ3laeEg2Zk9Na0NsSWM5YzZ6MzlOblRBM3FBd2tmU0kxR3ItSWlmdFJjUHdXNEtjMVZ4ZjdoTERqaHRFM3RLRmFwOEZ50gHMAUFVX3lxTE5idjlnUmZSQ3Zfc2o5T0ZPd2ZnNmVzY21YUUI4cWxVVk5ENW9TS0t2eTIxV2FQWUpHM29aYWczLVpZNlBwQ2hORXNtR1gzMkU5eVdSbGJwd0xScGtRMWlSOFJMWk9mZ2xCaGlFbEJsc0xFTWZLdkNyNVpaMzhuMmFiWllmR0VOM1RKQ0hmenZlcUQ5UEJYWWFnRmJlSUJDYU1tNzhqY3dDM2FNWENPZlF2YWtKQnU4aGhGSXZYcDhWcFpDMHYwZjM1ZE5yYw?oc=5",
-   "date": "2026-12-07",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "",
-   "stocks": []
-  },
-  {
-   "broker": "Angel One",
-   "title": "Angel One schedules analyst and investor meetings for Dec 2026",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2UzOFUwRmRHMjNLQzVNVFo1eV9Qc01tNmhkcHRVMFZuU3hkSHExaUVXcDlOOE9XNHRtY09yNVBuQWozY2pON1NkUndya1V5QTJRa1FKdnlNTUgzbjY1N21oUFAyRi12YlpnR0ZYZVNSMHlhWjY1UlJwNUJnOTBBbUk1blVLRUJVU2dyZDhodjB3WVpIa0FWbHYtWTFDdkg5YU0xeHJWU2RvUEtrSmR2Qw?oc=5",
-   "date": "2026-12-07",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "",
-   "stocks": []
-  },
-  {
-   "broker": "Angel One",
-   "title": "Angel One Ltd is Rated Buy by MarketsMOJO",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlE0NG9fX0MycnlKV2NMRGxQdjdHaEdjLUE1QVhIYjNUTVlIaGpaYkpJTjBXaEpKXzY4RmNZZ0tzdUppWEhSN1dHem52WW9HRnY2Tm1yS1Vyc01RZDYyRUt2Uzg5cXJHNlpwZnRoYVNDbFMzSHhZaTMzS3dwN0YtSkhtS0g0VWlIZ2NTOFNiTlZwUlNJZHNGZWFOUVl0eHVSdUNZb3VB?oc=5",
-   "date": "2026-12-07",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
-  },
-  {
-   "broker": "Angel One",
-   "title": "Angel One Nov Orders Rise 25% YoY; Clients Hit 40.98 Mn",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU1J5SS1JUzk0TkpvOVdtQ1NLTldfbHMyTkVlcjdxb1lpb0tzbVk5ZE5iZGkyd2JwQll4TDRxNFZYN3VHQk52WVVLQk1iVmJkRUpieDVxLTNSYnUzYTBsOGlpSG0tZ2JnV2tZbWxHdkFhREdLdmNSX1dRZGIzQ1QtcEl4THQtTlViUHQydGtFZU1PZVd1R0VBOHJZU3hrNkxkcnhaT2FzUU81TnBpVWc?oc=5",
-   "date": "2026-12-07",
-   "target": "",
-   "stop_loss": "",
-   "period": "",
-   "call": "",
-   "stocks": []
-  },
-  {
-   "broker": "Axis Direct",
-   "title": "Zee Business. . Gold Silver में बड़ी तेजी! Axis का नया Target, अब ₹1.32 लाख तक जाएगा सोना? | Meenu Sharma\n\nGold Silver Price Outlook: क्या Gold ₹1.32 लाख और Silver ₹1.66 लाख तक पहुंचेंगे? Axis Securities ने अपनी 7 December 2026 की Commodity Weekly Insights Report में Gold और Silver के लिए नए Technical Levels, Resistance, Support और Trading Targets बताए हैं।\n\nपिछले हफ्ते MCX Gold में 3.8% और Silver में 6.1% की तेजी देखने को मिली। अब सवाल है कि क्या यह तेजी आगे भी जारी रहेगी?\n\nइस वीडियो में जानिए:\n- MCX Gold का नया Target ₹1,32,000 और Resistance ₹1,31,100\n- Silver का Target ₹1,66,000 और Resistance ₹1,69,000\n- Gold और Silver के अहम Support और Stop-loss Levels\n- Axis Securities की Gold-Silver Buy Strategy\n- Dollar और US Treasury Yields में गिरावट का Gold-Silver पर असर\n- US Federal Reserve की बैठक से कीमती धातुओं पर क्या पड़ेगा प्रभाव?\n\nक्या मौजूदा स्तरों पर Gold और Silver में खरीदारी का मौका है? जानिए पूरी रिपोर्ट और एक्सपर्ट Outlook.\n\n**Disclaimer:** यह वीडियो केवल जानकारी के उद्देश्य से ",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPdUh6OE9nSzFoMnNrMFFEWkJ6ajR1S21xZXVPbmJSQ2Z5eG1ia1RKYkVFanVkN1VDc0xyZVJvaXc1b3c5dEt6NVdjYkhsQVZDYlBSeXJ4cUh3M2NiMG9BQWJrSUdqZ1NDUGZFek1KNmllWjBSejEzbkl3MDFQYlE0VzlER2ZaQUJjY3k1MGVjd0dVUmxJVi1lX1NZRXltbWNBODJFalppeHA3TDMtdmdySzJHLXZ2SjJSSUQtS2NpZXdyVlRlMnIxYzlpcEJuVU16ZXNKZVE0OXRIS2xDZmd1ZUtoRUxFd1V4UW9ERVdVUDRZTmpianJsRUYzVEF5anBQYnJsVm96MzE4anJWRDdzUFFUVWgzMFRhWkVhbjBzS1RIbDJRWFlvVHlfOC13d2o4NUpEZ3ltRWZEX3RaTzI4b2dFaS1pX3ZpUmFFVG9BX0poLTlidnY5cnN6cU4wSVBoRHpEaWxUNUlEOGpKMHhRSEJyOEpkWW9zUXQ3T0phQWVtTHFrdGdid2paMGxCZTZpVGQ5TU9Nc0RtLXJYSk94U0w2V2pxMXJTNENPMnBpV3BXUENjMEdNa3poT2wwSlJIUzhkUkVfVEhIRFhhUHdSaVMtZ2dvdlpuWlkwN2VTdldZYTY0RTlCNGRMa2gwN2poTGRoXzMzOHdaSWhpVVRIU1UyOXRSY1NzN3hrTmx0U29XWm5raFdJLUtCaEZWNm9FUFhSS01WR243Y2NSX09RNE9aWjYxQ2s?oc=5",
-   "date": "2026-12-07",
-   "target": "132000",
-   "stop_loss": "",
-   "period": "",
-   "call": "BUY",
-   "stocks": []
-  },
-  {
-   "broker": "Geojit",
-   "title": "Godrej Properties, Newgen Software among 3 stock ideas by Geojit",
-   "source": "IndiaIPO",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDB4dmhEdHRNUVpZZDRGSUJhSEdfQm54Z3E0c3pKTmNsaFlqQkhoYzhJWmRkRkEtYkRjR1hTZ2lKVGRySkdIb2F5U2dJeUl0d3ZPTDJFTkd3Ui05eEktdnZzeHNiR19MaVFMcWlHczlzMnlRYmVTUHdJdHNoZ19TT3VoUmJWNXdzVnhuZEgzczhzNS12Z3E0RUsxNzV5SFIy?oc=5",
-   "date": "2026-12-07",
-   "target": "1870",
-   "stop_loss": "1809",
-   "period": "",
-   "call": "",
-   "stocks": [
-    "Godrej Properties"
    ]
   }
  ]
