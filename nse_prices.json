@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-14T10:24:46.500078+00:00",
+  "updated": "2026-12-15T07:49:26.895277+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
     "BAJFINANCE": {
       "name": "Bajaj Finance",
-      "cmp": 1103.5,
-      "change": 7.5,
-      "change_percent": 0.68,
+      "cmp": 1098.5,
+      "change": -5.9,
+      "change_percent": -0.53,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 6416731,
-      "timestamp": "2026-12-14 15:54:27",
+      "volume": 1830774,
+      "timestamp": "2026-12-15 13:19:26",
       "status": "success"
     },
     "BHARAT ELECTRONICS": {
@@ -20,51 +20,29 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "BHARTI AIRTEL": {
-      "name": "Bharti Airtel",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "DIXON": {
       "name": "Dixon",
-      "cmp": 12570.0,
-      "change": 149.0,
-      "change_percent": 1.2,
+      "cmp": 12666.0,
+      "change": 93.0,
+      "change_percent": 0.74,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 249921,
-      "timestamp": "2026-12-14 15:53:26",
+      "volume": 206989,
+      "timestamp": "2026-12-15 13:19:26",
       "status": "success"
     },
     "FORTIS": {
       "name": "Fortis Healthcare",
-      "cmp": 892.8,
-      "change": 24.2,
-      "change_percent": 2.79,
+      "cmp": 881.55,
+      "change": -11.7,
+      "change_percent": -1.31,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 2444452,
-      "timestamp": "2026-12-14 15:54:27",
+      "volume": 532200,
+      "timestamp": "2026-12-15 13:19:26",
       "status": "success"
-    },
-    "GAIL": {
-      "name": "GAIL",
-      "cmp": 200.88,
-      "change": -0.84,
-      "change_percent": -0.42,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 10352327,
-      "timestamp": "2026-12-14 15:53:26",
-      "status": "success"
-    },
-    "GODREJ PROPERTIES": {
-      "name": "Godrej Properties",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "HDFC BANK": {
       "name": "HDFC Bank",
@@ -73,26 +51,14 @@
     },
     "ICICIBANK": {
       "name": "ICICI Bank",
-      "cmp": 1678.4,
-      "change": 4.4,
-      "change_percent": 0.26,
+      "cmp": 1673.8,
+      "change": -5.5,
+      "change_percent": -0.33,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 6989512,
-      "timestamp": "2026-12-14 15:54:27",
-      "status": "success"
-    },
-    "ITC": {
-      "name": "ITC",
-      "cmp": 300.6,
-      "change": -4.9,
-      "change_percent": -1.6,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 11094406,
-      "timestamp": "2026-12-14 15:54:27",
+      "volume": 6963527,
+      "timestamp": "2026-12-15 13:19:26",
       "status": "success"
     },
     "MARUTI SUZUKI": {
@@ -105,18 +71,6 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "MOTHERSON": {
-      "name": "Motherson",
-      "cmp": 167.75,
-      "change": -1.5,
-      "change_percent": -0.89,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 21863054,
-      "timestamp": "2026-12-14 15:54:27",
-      "status": "success"
-    },
     "STATE BANK OF INDIA": {
       "name": "State Bank of India",
       "status": "unavailable",
@@ -124,26 +78,26 @@
     },
     "SWIGGY": {
       "name": "Swiggy",
-      "cmp": 204.21,
-      "change": -13.02,
-      "change_percent": -5.99,
+      "cmp": 213.85,
+      "change": 9.59,
+      "change_percent": 4.7,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 107573505,
-      "timestamp": "2026-12-14 15:53:26",
+      "volume": 90213540,
+      "timestamp": "2026-12-15 13:19:26",
       "status": "success"
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "cmp": 161.0,
-      "change": -0.3,
-      "change_percent": -0.19,
+      "cmp": 161.29,
+      "change": 0.29,
+      "change_percent": 0.18,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 19577097,
-      "timestamp": "2026-12-14 15:53:26",
+      "volume": 11551911,
+      "timestamp": "2026-12-15 13:19:26",
       "status": "success"
     },
     "TECH MAHINDRA": {
