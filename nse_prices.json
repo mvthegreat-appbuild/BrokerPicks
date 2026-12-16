@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-15T07:49:26.895277+00:00",
+  "updated": "2026-12-16T03:14:38.328247+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
     "BAJFINANCE": {
       "name": "Bajaj Finance",
-      "cmp": 1098.5,
-      "change": -5.9,
-      "change_percent": -0.53,
+      "cmp": 1094.7,
+      "change": -8.8,
+      "change_percent": -0.8,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1830774,
-      "timestamp": "2026-12-15 13:19:26",
+      "volume": 3960028,
+      "timestamp": "2026-12-15 16:00:28",
       "status": "success"
     },
     "BHARAT ELECTRONICS": {
@@ -22,27 +22,49 @@
     },
     "DIXON": {
       "name": "Dixon",
-      "cmp": 12666.0,
-      "change": 93.0,
-      "change_percent": 0.74,
+      "cmp": 12605.0,
+      "change": 35.0,
+      "change_percent": 0.28,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 206989,
-      "timestamp": "2026-12-15 13:19:26",
+      "volume": 289518,
+      "timestamp": "2026-12-15 16:00:28",
       "status": "success"
     },
     "FORTIS": {
       "name": "Fortis Healthcare",
-      "cmp": 881.55,
-      "change": -11.7,
-      "change_percent": -1.31,
+      "cmp": 882.0,
+      "change": -10.8,
+      "change_percent": -1.21,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 532200,
-      "timestamp": "2026-12-15 13:19:26",
+      "volume": 1012356,
+      "timestamp": "2026-12-15 16:00:28",
       "status": "success"
+    },
+    "GAIL": {
+      "name": "GAIL",
+      "cmp": 186.65,
+      "change": -14.23,
+      "change_percent": -7.08,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 29412652,
+      "timestamp": "2026-12-15 16:00:28",
+      "status": "success"
+    },
+    "GODREJ PROPERTIES": {
+      "name": "Godrej Properties",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "HCL TECHNOLOGIES": {
+      "name": "HCL Technologies",
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "HDFC BANK": {
       "name": "HDFC Bank",
@@ -51,14 +73,14 @@
     },
     "ICICIBANK": {
       "name": "ICICI Bank",
-      "cmp": 1673.8,
-      "change": -5.5,
-      "change_percent": -0.33,
+      "cmp": 1667.5,
+      "change": -10.9,
+      "change_percent": -0.65,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 6963527,
-      "timestamp": "2026-12-15 13:19:26",
+      "volume": 13580607,
+      "timestamp": "2026-12-15 16:00:28",
       "status": "success"
     },
     "MARUTI SUZUKI": {
@@ -76,34 +98,46 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
+    "SUN PHARMA": {
+      "name": "Sun Pharma",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
     "SWIGGY": {
       "name": "Swiggy",
-      "cmp": 213.85,
-      "change": 9.59,
-      "change_percent": 4.7,
+      "cmp": 216.02,
+      "change": 11.81,
+      "change_percent": 5.78,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 90213540,
-      "timestamp": "2026-12-15 13:19:26",
+      "volume": 138601660,
+      "timestamp": "2026-12-15 16:00:28",
       "status": "success"
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "cmp": 161.29,
-      "change": 0.29,
-      "change_percent": 0.18,
+      "cmp": 160.0,
+      "change": -1.0,
+      "change_percent": -0.62,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 11551911,
-      "timestamp": "2026-12-15 13:19:26",
+      "volume": 18988560,
+      "timestamp": "2026-12-15 16:00:28",
       "status": "success"
     },
-    "TECH MAHINDRA": {
-      "name": "Tech Mahindra",
-      "status": "unavailable",
-      "error": "CMP unavailable"
+    "VOLTAS": {
+      "name": "Voltas",
+      "cmp": 1235.2,
+      "change": -1.1,
+      "change_percent": -0.09,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 908561,
+      "timestamp": "2026-12-15 16:00:28",
+      "status": "success"
     }
   }
 }
