@@ -1,59 +1,23 @@
 {
-  "updated": "2026-12-16T03:14:38.328247+00:00",
+  "updated": "2026-12-16T14:24:23.857554+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
-    "BAJFINANCE": {
-      "name": "Bajaj Finance",
-      "cmp": 1094.7,
-      "change": -8.8,
-      "change_percent": -0.8,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 3960028,
-      "timestamp": "2026-12-15 16:00:28",
-      "status": "success"
-    },
-    "BHARAT ELECTRONICS": {
-      "name": "Bharat Electronics",
+    "APOLLO TYRES": {
+      "name": "Apollo Tyres",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "DIXON": {
-      "name": "Dixon",
-      "cmp": 12605.0,
-      "change": 35.0,
-      "change_percent": 0.28,
+    "BAJFINANCE": {
+      "name": "Bajaj Finance",
+      "cmp": 1079.2,
+      "change": -15.5,
+      "change_percent": -1.42,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 289518,
-      "timestamp": "2026-12-15 16:00:28",
-      "status": "success"
-    },
-    "FORTIS": {
-      "name": "Fortis Healthcare",
-      "cmp": 882.0,
-      "change": -10.8,
-      "change_percent": -1.21,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 1012356,
-      "timestamp": "2026-12-15 16:00:28",
-      "status": "success"
-    },
-    "GAIL": {
-      "name": "GAIL",
-      "cmp": 186.65,
-      "change": -14.23,
-      "change_percent": -7.08,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 29412652,
-      "timestamp": "2026-12-15 16:00:28",
+      "volume": 4144337,
+      "timestamp": "2026-12-16 16:00:27",
       "status": "success"
     },
     "GODREJ PROPERTIES": {
@@ -61,27 +25,27 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "HCL TECHNOLOGIES": {
-      "name": "HCL Technologies",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "HDFC BANK": {
-      "name": "HDFC Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "ICICIBANK": {
-      "name": "ICICI Bank",
-      "cmp": 1667.5,
-      "change": -10.9,
-      "change_percent": -0.65,
+    "ITC": {
+      "name": "ITC",
+      "cmp": 298.7,
+      "change": -0.4,
+      "change_percent": -0.13,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 13580607,
-      "timestamp": "2026-12-15 16:00:28",
+      "volume": 9748306,
+      "timestamp": "2026-12-16 16:00:27",
       "status": "success"
+    },
+    "INDUSIND BANK": {
+      "name": "IndusInd Bank",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "LARSEN & TOUBRO": {
+      "name": "Larsen & Toubro",
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "MARUTI SUZUKI": {
       "name": "Maruti Suzuki",
@@ -92,6 +56,18 @@
       "name": "Max Healthcare",
       "status": "unavailable",
       "error": "CMP unavailable"
+    },
+    "SIEMENS": {
+      "name": "Siemens",
+      "cmp": 3765.0,
+      "change": 63.4,
+      "change_percent": 1.71,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 660759,
+      "timestamp": "2026-12-16 16:00:27",
+      "status": "success"
     },
     "STATE BANK OF INDIA": {
       "name": "State Bank of India",
@@ -105,38 +81,38 @@
     },
     "SWIGGY": {
       "name": "Swiggy",
-      "cmp": 216.02,
-      "change": 11.81,
-      "change_percent": 5.78,
+      "cmp": 219.28,
+      "change": 3.26,
+      "change_percent": 1.51,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 138601660,
-      "timestamp": "2026-12-15 16:00:28",
+      "volume": 89407954,
+      "timestamp": "2026-12-16 16:00:27",
       "status": "success"
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "cmp": 160.0,
-      "change": -1.0,
-      "change_percent": -0.62,
+      "cmp": 162.26,
+      "change": 2.26,
+      "change_percent": 1.41,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 18988560,
-      "timestamp": "2026-12-15 16:00:28",
+      "volume": 24899654,
+      "timestamp": "2026-12-16 16:00:27",
       "status": "success"
     },
     "VOLTAS": {
       "name": "Voltas",
-      "cmp": 1235.2,
-      "change": -1.1,
-      "change_percent": -0.09,
+      "cmp": 1231.4,
+      "change": -3.8,
+      "change_percent": -0.31,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 908561,
-      "timestamp": "2026-12-15 16:00:28",
+      "volume": 696899,
+      "timestamp": "2026-12-16 16:00:27",
       "status": "success"
     }
   }
