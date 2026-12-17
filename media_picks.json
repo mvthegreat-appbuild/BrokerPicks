@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-17T09:20:51.076675+00:00",
+  "updated": "2026-12-17T15:56:45.791689+00:00",
   "sources": [
     "Moneycontrol"
   ],
   "source_counts": {
-    "Moneycontrol": 10
+    "Moneycontrol": 12
   },
   "collection_window_days": 10,
   "errors": {},
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 17,
-    "decoded_moneycontrol_urls": 13,
-    "unresolved_google_links": 4,
+    "rss_unique_recent_articles": 20,
+    "decoded_moneycontrol_urls": 20,
+    "unresolved_google_links": 0,
     "article_fetch_failures": 0,
-    "excluded_rss_old": 88,
+    "excluded_rss_old": 86,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
     "excluded_original_undated": 0,
     "excluded_original_future": 0,
-    "confirmed_recommendations": 10,
+    "confirmed_recommendations": 12,
     "unverified_trade_candidates": 4,
-    "explicit_stock_sections_detected": 14
+    "explicit_stock_sections_detected": 16
   },
   "items": [
     {
@@ -128,6 +128,38 @@
       "published_at": "2026-12-14T03:16:32+00:00",
       "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
       "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+      "entry": "305.5",
+      "target": "328, 330",
+      "stop_loss": "200, 20, 200",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Larsen & Toubro",
+      "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com",
+      "published_at": "2026-12-14T03:16:32+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html/amp",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html/amp",
+      "entry": "4163.5",
+      "target": "4440",
+      "stop_loss": "4090",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "ITC",
+      "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com",
+      "published_at": "2026-12-14T03:16:32+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html/amp",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html/amp",
       "entry": "305.5",
       "target": "328, 330",
       "stop_loss": "200, 20, 200",
