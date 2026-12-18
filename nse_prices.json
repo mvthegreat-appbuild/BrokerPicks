@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:11:08.308086+00:00",
+  "updated": "2026-12-18T08:08:04.491050+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -10,14 +10,14 @@
     },
     "BAJFINANCE": {
       "name": "Bajaj Finance",
-      "cmp": 1072.6,
-      "change": -6.6,
-      "change_percent": -0.61,
+      "cmp": 1081.5,
+      "change": 8.8,
+      "change_percent": 0.82,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 5818028,
-      "timestamp": "2026-12-17 16:00:28",
+      "volume": 2930497,
+      "timestamp": "2026-12-18 13:37:26",
       "status": "success"
     },
     "GODREJ PROPERTIES": {
@@ -27,14 +27,14 @@
     },
     "ITC": {
       "name": "ITC",
-      "cmp": 304.4,
-      "change": 5.7,
-      "change_percent": 1.91,
+      "cmp": 302.8,
+      "change": -1.75,
+      "change_percent": -0.57,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 21540025,
-      "timestamp": "2026-12-17 16:00:28",
+      "volume": 9440040,
+      "timestamp": "2026-12-18 13:37:26",
       "status": "success"
     },
     "INDUSIND BANK": {
@@ -59,14 +59,14 @@
     },
     "SIEMENS": {
       "name": "Siemens",
-      "cmp": 3807.0,
-      "change": 42.0,
-      "change_percent": 1.12,
+      "cmp": 3771.3,
+      "change": -34.3,
+      "change_percent": -0.9,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 2936588,
-      "timestamp": "2026-12-17 16:00:28",
+      "volume": 247396,
+      "timestamp": "2026-12-18 13:37:26",
       "status": "success"
     },
     "STATE BANK OF INDIA": {
@@ -81,38 +81,38 @@
     },
     "SWIGGY": {
       "name": "Swiggy",
-      "cmp": 209.04,
-      "change": -10.24,
-      "change_percent": -4.67,
+      "cmp": 213.45,
+      "change": 4.46,
+      "change_percent": 2.13,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 94936807,
-      "timestamp": "2026-12-17 16:00:28",
+      "volume": 39892124,
+      "timestamp": "2026-12-18 13:37:26",
       "status": "success"
     },
     "TATASTEEL": {
       "name": "Tata Steel",
-      "cmp": 162.11,
-      "change": -0.15,
-      "change_percent": -0.09,
+      "cmp": 161.8,
+      "change": -0.24,
+      "change_percent": -0.15,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 14783819,
-      "timestamp": "2026-12-17 16:00:28",
+      "volume": 13515759,
+      "timestamp": "2026-12-18 13:37:26",
       "status": "success"
     },
     "VOLTAS": {
       "name": "Voltas",
-      "cmp": 1211.3,
-      "change": -20.1,
-      "change_percent": -1.63,
+      "cmp": 1194.3,
+      "change": -17.3,
+      "change_percent": -1.43,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 352556,
-      "timestamp": "2026-12-17 16:00:28",
+      "volume": 260586,
+      "timestamp": "2026-12-18 13:37:26",
       "status": "success"
     }
   }
