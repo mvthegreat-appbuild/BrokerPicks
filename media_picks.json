@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:42:15.093172+00:00",
+  "updated": "2026-12-19T00:03:32.401494+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -12,7 +12,6 @@
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html/amp": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/shreesiddhivinayakgreentechindustries/stock-views-SSG02-6months.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/mc-buzz/14097734-article-14097734.html/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
@@ -27,17 +26,16 @@
     "https://www.moneycontrol.com/news/business/markets/bank-nifty-may-climb-to-73-500-in-2027-15-upside-potential-predicts-icici-direct-sbi-top-pick-in-banking-sector-14103495.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trading-plan-will-nifty-50-defend-25-600-bank-nifty-hold-above-63-000-amid-consolidation-with-a-negative-bias-14105749.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-reclaim-25-800-bank-nifty-extend-rally-toward-64-000-14106588.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/automobile/hyundai-offers-discounts-of-up-to-rs-80-000-on-bayon-barely-six-weeks-after-launch-article-14102981.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/increasing-competition-in-private-credit-has-created-pricing-pressure-hdfc-amc-s-navneet-munot-14106502.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/cryptocurrency/bitcoin-s-world-of-peril-deepens-as-safe-bonds-offer-nearly-5-14106658.html/amp": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 22,
-    "decoded_moneycontrol_urls": 22,
+    "rss_unique_recent_articles": 20,
+    "decoded_moneycontrol_urls": 20,
     "unresolved_google_links": 0,
-    "article_fetch_failures": 22,
-    "excluded_rss_old": 84,
+    "article_fetch_failures": 20,
+    "excluded_rss_old": 86,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
