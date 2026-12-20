@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:22:58.587927+00:00",
+  "updated": "2026-12-20T13:34:48.083624+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -35,22 +35,27 @@
       "timestamp": "2026-12-18 16:00:27",
       "status": "success"
     },
+    "GAIL": {
+      "name": "GAIL",
+      "cmp": 189.53,
+      "change": 2.52,
+      "change_percent": 1.35,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 10818477,
+      "timestamp": "2026-12-18 16:00:27",
+      "status": "success"
+    },
     "GODREJ PROPERTIES": {
       "name": "Godrej Properties",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "ITC": {
-      "name": "ITC",
-      "cmp": 305.0,
-      "change": 0.6,
-      "change_percent": 0.2,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 22828162,
-      "timestamp": "2026-12-18 16:00:27",
-      "status": "success"
+    "HDFC BANK": {
+      "name": "HDFC Bank",
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "INDUSIND BANK": {
       "name": "IndusInd Bank",
@@ -78,11 +83,6 @@
       "volume": 401490,
       "timestamp": "2026-12-18 16:00:27",
       "status": "success"
-    },
-    "STATE BANK OF INDIA": {
-      "name": "State Bank of India",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "SUN PHARMA": {
       "name": "Sun Pharma",
