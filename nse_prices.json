@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:37:53.728295+00:00",
+  "updated": "2026-12-21T11:09:53.244384+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -18,16 +18,38 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "COFORGE": {
-      "name": "Coforge",
-      "cmp": 2330.0,
-      "change": 72.0,
-      "change_percent": 3.19,
+    "BHARAT FORGE": {
+      "name": "Bharat Forge",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "BHARAT PETROLEUM": {
+      "name": "Bharat Petroleum",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "CDSL": {
+      "name": "CDSL",
+      "cmp": 1403.6,
+      "change": -12.7,
+      "change_percent": -0.9,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1526196,
-      "timestamp": "2026-12-18 16:00:27",
+      "volume": 792525,
+      "timestamp": "2026-12-21 16:00:29",
+      "status": "success"
+    },
+    "COFORGE": {
+      "name": "Coforge",
+      "cmp": 2309.0,
+      "change": -21.0,
+      "change_percent": -0.9,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 1565628,
+      "timestamp": "2026-12-21 16:00:29",
       "status": "success"
     },
     "DR REDDY'S": {
@@ -35,16 +57,21 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
+    "EXIDE": {
+      "name": "Exide",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
     "GAIL": {
       "name": "GAIL",
-      "cmp": 189.53,
-      "change": 2.52,
-      "change_percent": 1.35,
+      "cmp": 186.5,
+      "change": -3.03,
+      "change_percent": -1.6,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 10818477,
-      "timestamp": "2026-12-18 16:00:27",
+      "volume": 11511554,
+      "timestamp": "2026-12-21 16:00:29",
       "status": "success"
     },
     "GODREJ PROPERTIES": {
@@ -54,14 +81,14 @@
     },
     "GRASIM": {
       "name": "Grasim",
-      "cmp": 3136.8,
-      "change": 29.0,
-      "change_percent": 0.93,
+      "cmp": 3109.8,
+      "change": -27.0,
+      "change_percent": -0.86,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 524399,
-      "timestamp": "2026-12-18 16:00:27",
+      "volume": 226268,
+      "timestamp": "2026-12-21 16:00:29",
       "status": "success"
     },
     "HDFC BANK": {
@@ -86,14 +113,14 @@
     },
     "SIEMENS": {
       "name": "Siemens",
-      "cmp": 3757.3,
-      "change": -49.7,
-      "change_percent": -1.31,
+      "cmp": 3799.6,
+      "change": 42.3,
+      "change_percent": 1.13,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 401490,
-      "timestamp": "2026-12-18 16:00:27",
+      "volume": 308991,
+      "timestamp": "2026-12-21 16:00:29",
       "status": "success"
     },
     "STATE BANK OF INDIA": {
@@ -106,27 +133,34 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "TVS MOTOR": {
-      "name": "TVS Motor",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "TATAPOWER": {
       "name": "Tata Power",
-      "cmp": 322.95,
-      "change": -4.05,
-      "change_percent": -1.24,
+      "cmp": 324.4,
+      "change": 1.45,
+      "change_percent": 0.45,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 6077268,
-      "timestamp": "2026-12-18 16:00:27",
+      "volume": 3495463,
+      "timestamp": "2026-12-21 16:00:29",
       "status": "success"
     },
     "ULTRATECH CEMENT": {
       "name": "UltraTech Cement",
       "status": "unavailable",
       "error": "CMP unavailable"
+    },
+    "VOLTAS": {
+      "name": "Voltas",
+      "cmp": 1176.3,
+      "change": -24.7,
+      "change_percent": -2.06,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 2130482,
+      "timestamp": "2026-12-21 16:00:29",
+      "status": "success"
     },
     "WAAREE": {
       "name": "Waaree",
