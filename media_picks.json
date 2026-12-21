@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:04:03.766385+00:00",
+  "updated": "2026-12-21T01:25:47.500482+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -19,20 +19,18 @@
     "https://www.moneycontrol.com/news/market-outlook/trade-spotlight-dr-reddy%C3%A2/amp": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/race-for-advent-backed-dfm-foods-chryscapital-partners-group-eqt-and-itc-to-submit-binding-bids-soon-14106479.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/tata-elxsi-kpit-tech-shares-rise-up-to-4-5-as-us-senate-passes-chinese-car-ban-bill-here-s-why-14106094.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/education/ca-intermediate-january-2027-what-should-students-study-in-the-last-10-days-here-s-what-to-know-article-14107926.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/bank-nifty-may-climb-to-73-500-in-2027-15-upside-potential-predicts-icici-direct-sbi-top-pick-in-banking-sector-14103495.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/increasing-competition-in-private-credit-has-created-pricing-pressure-hdfc-amc-s-navneet-munot-14106502.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/automobile/hyundai-offers-discounts-of-up-to-rs-80-000-on-bayon-barely-six-weeks-after-launch-article-14102981.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/trends/i-d-regret-never-trying-man-quits-stable-job-to-prepare-for-cat-gets-into-mdi-gurgaon-and-escp-14103992.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/cryptocurrency/bitcoin-s-world-of-peril-deepens-as-safe-bonds-offer-nearly-5-14106658.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 17,
-    "decoded_moneycontrol_urls": 17,
-    "unresolved_google_links": 0,
-    "article_fetch_failures": 17,
-    "excluded_rss_old": 88,
+    "rss_unique_recent_articles": 16,
+    "decoded_moneycontrol_urls": 15,
+    "unresolved_google_links": 1,
+    "article_fetch_failures": 15,
+    "excluded_rss_old": 89,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
