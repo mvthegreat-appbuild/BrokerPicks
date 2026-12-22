@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:46:16.050899+00:00",
+  "updated": "2026-12-22T16:13:22.848829+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -8,18 +8,8 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "AXIS BANK": {
-      "name": "Axis Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "BHARAT ELECTRONICS": {
       "name": "Bharat Electronics",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "BHARAT FORGE": {
-      "name": "Bharat Forge",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
@@ -28,28 +18,16 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "CDSL": {
-      "name": "CDSL",
-      "cmp": 1385.0,
-      "change": -18.9,
-      "change_percent": -1.35,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 838967,
-      "timestamp": "2026-12-22 14:14:31",
-      "status": "success"
-    },
     "COFORGE": {
       "name": "Coforge",
-      "cmp": 2287.9,
-      "change": -20.7,
-      "change_percent": -0.9,
+      "cmp": 2309.7,
+      "change": 0.7,
+      "change_percent": 0.03,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1135131,
-      "timestamp": "2026-12-22 14:14:31",
+      "volume": 1472338,
+      "timestamp": "2026-12-22 16:00:27",
       "status": "success"
     },
     "DR REDDY'S": {
@@ -62,47 +40,20 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "GAIL": {
-      "name": "GAIL",
-      "cmp": 181.65,
-      "change": 0.2,
-      "change_percent": 0.11,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 4772032,
-      "timestamp": "2026-12-22 14:16:27",
-      "status": "success"
-    },
-    "GODREJ PROPERTIES": {
-      "name": "Godrej Properties",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "GRASIM": {
       "name": "Grasim",
-      "cmp": 3061.0,
-      "change": -49.2,
-      "change_percent": -1.58,
+      "cmp": 3061.5,
+      "change": -48.3,
+      "change_percent": -1.55,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 299746,
-      "timestamp": "2026-12-22 14:16:27",
+      "volume": 446812,
+      "timestamp": "2026-12-22 16:00:27",
       "status": "success"
-    },
-    "HDFC BANK": {
-      "name": "HDFC Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "INDUSIND BANK": {
       "name": "IndusInd Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "LARSEN & TOUBRO": {
-      "name": "Larsen & Toubro",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
@@ -111,16 +62,21 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
+    "RELIANCE INDUSTRIES": {
+      "name": "Reliance Industries",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
     "SIEMENS": {
       "name": "Siemens",
-      "cmp": 3684.5,
-      "change": -110.0,
-      "change_percent": -2.9,
+      "cmp": 3707.5,
+      "change": -92.1,
+      "change_percent": -2.42,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 161889,
-      "timestamp": "2026-12-22 14:16:27",
+      "volume": 230353,
+      "timestamp": "2026-12-22 16:00:27",
       "status": "success"
     },
     "STATE BANK OF INDIA": {
@@ -128,39 +84,22 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "SUN PHARMA": {
-      "name": "Sun Pharma",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "TATAPOWER": {
       "name": "Tata Power",
-      "cmp": 322.1,
-      "change": -2.3,
-      "change_percent": -0.71,
+      "cmp": 322.6,
+      "change": -1.8,
+      "change_percent": -0.55,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 2556362,
-      "timestamp": "2026-12-22 14:16:27",
+      "volume": 3325178,
+      "timestamp": "2026-12-22 16:00:27",
       "status": "success"
     },
     "ULTRATECH CEMENT": {
       "name": "UltraTech Cement",
       "status": "unavailable",
       "error": "CMP unavailable"
-    },
-    "VOLTAS": {
-      "name": "Voltas",
-      "cmp": 1190.0,
-      "change": 14.3,
-      "change_percent": 1.22,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 1207766,
-      "timestamp": "2026-12-22 14:16:27",
-      "status": "success"
     },
     "WAAREE": {
       "name": "Waaree",
