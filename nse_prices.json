@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:32:19.884023+00:00",
+  "updated": "2026-12-23T07:46:05.018844+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -20,14 +20,14 @@
     },
     "COFORGE": {
       "name": "Coforge",
-      "cmp": 2309.7,
-      "change": 0.7,
-      "change_percent": 0.03,
+      "cmp": 2280.4,
+      "change": -29.2,
+      "change_percent": -1.26,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1472338,
-      "timestamp": "2026-12-22 16:00:27",
+      "volume": 2077511,
+      "timestamp": "2026-12-23 13:15:27",
       "status": "success"
     },
     "DR REDDY'S": {
@@ -42,14 +42,14 @@
     },
     "GRASIM": {
       "name": "Grasim",
-      "cmp": 3061.5,
-      "change": -48.3,
-      "change_percent": -1.55,
+      "cmp": 3097.5,
+      "change": 37.6,
+      "change_percent": 1.23,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 446812,
-      "timestamp": "2026-12-22 16:00:27",
+      "volume": 489047,
+      "timestamp": "2026-12-23 13:15:27",
       "status": "success"
     },
     "INDUSIND BANK": {
@@ -69,14 +69,14 @@
     },
     "SIEMENS": {
       "name": "Siemens",
-      "cmp": 3707.5,
-      "change": -92.1,
-      "change_percent": -2.42,
+      "cmp": 3759.1,
+      "change": 50.0,
+      "change_percent": 1.35,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 230353,
-      "timestamp": "2026-12-22 16:00:27",
+      "volume": 169168,
+      "timestamp": "2026-12-23 13:15:27",
       "status": "success"
     },
     "STATE BANK OF INDIA": {
@@ -86,14 +86,14 @@
     },
     "TATAPOWER": {
       "name": "Tata Power",
-      "cmp": 322.6,
-      "change": -1.8,
-      "change_percent": -0.55,
+      "cmp": 318.9,
+      "change": -3.85,
+      "change_percent": -1.19,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 3325178,
-      "timestamp": "2026-12-22 16:00:27",
+      "volume": 2076562,
+      "timestamp": "2026-12-23 13:15:27",
       "status": "success"
     },
     "ULTRATECH CEMENT": {
