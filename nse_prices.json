@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-24T06:48:41.230417+00:00",
+  "updated": "2026-12-24T14:27:32.914371+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
+    "AU SMALL FINANCE BANK": {
+      "name": "AU Small Finance Bank",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "ADANI POWER": {
+      "name": "Adani Power",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "AXIS BANK": {
+      "name": "Axis Bank",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "BHARAT ELECTRONICS": {
+      "name": "Bharat Electronics",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
     "BHARAT FORGE": {
       "name": "Bharat Forge",
       "status": "unavailable",
@@ -13,28 +33,16 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "COFORGE": {
-      "name": "Coforge",
-      "cmp": 2221.3,
-      "change": -66.9,
-      "change_percent": -2.92,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 723279,
-      "timestamp": "2026-12-24 12:18:27",
-      "status": "success"
-    },
     "DIXON": {
       "name": "Dixon",
-      "cmp": 12388.0,
-      "change": -28.0,
-      "change_percent": -0.23,
+      "cmp": 12384.0,
+      "change": -36.0,
+      "change_percent": -0.29,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 161163,
-      "timestamp": "2026-12-24 12:18:27",
+      "volume": 324311,
+      "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
     "DR REDDY'S": {
@@ -49,32 +57,44 @@
     },
     "GAIL": {
       "name": "GAIL",
-      "cmp": 180.45,
-      "change": -2.21,
-      "change_percent": -1.21,
+      "cmp": 180.61,
+      "change": -2.09,
+      "change_percent": -1.14,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1659177,
-      "timestamp": "2026-12-24 12:18:27",
+      "volume": 3651653,
+      "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
     "GRASIM": {
       "name": "Grasim",
-      "cmp": 3124.7,
-      "change": 21.4,
-      "change_percent": 0.69,
+      "cmp": 3123.4,
+      "change": 20.4,
+      "change_percent": 0.66,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 201163,
-      "timestamp": "2026-12-24 12:18:27",
+      "volume": 752209,
+      "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
     "HDFC BANK": {
       "name": "HDFC Bank",
       "status": "unavailable",
       "error": "CMP unavailable"
+    },
+    "HAL": {
+      "name": "Hindustan Aeronautics",
+      "cmp": 5678.0,
+      "change": -49.0,
+      "change_percent": -0.86,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 655329,
+      "timestamp": "2026-12-24 16:00:28",
+      "status": "success"
     },
     "HINDUSTAN UNILEVER": {
       "name": "Hindustan Unilever",
@@ -83,31 +103,26 @@
     },
     "INDIGO": {
       "name": "IndiGo",
-      "cmp": 5481.0,
-      "change": 68.0,
-      "change_percent": 1.26,
+      "cmp": 5300.0,
+      "change": -112.5,
+      "change_percent": -2.08,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 503810,
-      "timestamp": "2026-12-24 12:18:27",
+      "volume": 1467410,
+      "timestamp": "2026-12-24 16:00:28",
       "status": "success"
-    },
-    "INDUSIND BANK": {
-      "name": "IndusInd Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "KAYNES": {
       "name": "Kaynes",
-      "cmp": 2707.5,
-      "change": 14.9,
-      "change_percent": 0.55,
+      "cmp": 2709.0,
+      "change": 15.0,
+      "change_percent": 0.56,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 670540,
-      "timestamp": "2026-12-24 12:18:27",
+      "volume": 1006259,
+      "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
     "LARSEN & TOUBRO": {
@@ -115,44 +130,10 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "NESTLE INDIA": {
-      "name": "Nestle India",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "RELIANCE INDUSTRIES": {
-      "name": "Reliance Industries",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "STATE BANK OF INDIA": {
       "name": "State Bank of India",
       "status": "unavailable",
       "error": "CMP unavailable"
-    },
-    "SUZLON": {
-      "name": "Suzlon",
-      "cmp": 31.15,
-      "change": -0.16,
-      "change_percent": -0.51,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 28989417,
-      "timestamp": "2026-12-24 12:18:27",
-      "status": "success"
-    },
-    "TATAPOWER": {
-      "name": "Tata Power",
-      "cmp": 315.6,
-      "change": -3.15,
-      "change_percent": -0.99,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 1953438,
-      "timestamp": "2026-12-24 12:18:27",
-      "status": "success"
     },
     "WAAREE": {
       "name": "Waaree",
