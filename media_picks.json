@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:03:29.055085+00:00",
+  "updated": "2026-12-24T00:36:54.234911+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -22,19 +22,19 @@
     "https://www.moneycontrol.com/news/business/markets/technical-view-momentum-indicators-signal-further-downside-risk-for-nifty-50-bank-nifty-despite-sharp-recovery-from-intraday-lows-14109492.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/india-stocks-lag-peers-but-foreign-money-keeps-flowing-despite-163-valuation-premium-14108277.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/race-for-advent-backed-dfm-foods-chryscapital-partners-group-eqt-and-itc-to-submit-binding-bids-soon-14106479.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/education/ca-intermediate-january-2027-what-should-students-study-in-the-last-10-days-here-s-what-to-know-article-14107926.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/nifty-s-10-year-winning-streak-what-s-different-about-this-run-and-what-s-at-stake-in-the-last-week-of-2026-14110087.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/education/ca-intermediate-january-2027-what-should-students-study-in-the-last-10-days-here-s-what-to-know-article-14107926.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/year-end-rally-in-sight-data-shows-smallcaps-cpses-have-been-the-most-favoured-14109284.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/nazara-technologies-promoters-sell-2-42-stake-after-founder-nitish-mittersain-chairman-vikash-mittersain-resign-from-board-14108733.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-defend-25-500-bank-nifty-hold-above-62-500-amid-ongoing-consolidation-14108819.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/tata-elxsi-kpit-tech-shares-rise-up-to-4-5-as-us-senate-passes-chinese-car-ban-bill-here-s-why-14106094.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/indian-indices/nifty-india-mfg-133.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/cryptocurrency/bitcoin-s-world-of-peril-deepens-as-safe-bonds-offer-nearly-5-14106658.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 21,
+    "rss_unique_recent_articles": 22,
     "decoded_moneycontrol_urls": 21,
-    "unresolved_google_links": 0,
+    "unresolved_google_links": 1,
     "article_fetch_failures": 21,
     "excluded_rss_old": 82,
     "excluded_rss_undated": 0,
