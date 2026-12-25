@@ -1,13 +1,8 @@
 {
-  "updated": "2026-12-25T05:46:10.226951+00:00",
+  "updated": "2026-12-25T12:39:41.342586+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
-    "AU SMALL FINANCE BANK": {
-      "name": "AU Small Finance Bank",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "ADANI POWER": {
       "name": "Adani Power",
       "status": "unavailable",
@@ -17,6 +12,18 @@
       "name": "Axis Bank",
       "status": "unavailable",
       "error": "CMP unavailable"
+    },
+    "BAJFINANCE": {
+      "name": "Bajaj Finance",
+      "cmp": 1075.0,
+      "change": -12.0,
+      "change_percent": -1.1,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 3203131,
+      "timestamp": "2026-12-24 16:00:28",
+      "status": "success"
     },
     "BHARAT ELECTRONICS": {
       "name": "Bharat Electronics",
@@ -130,18 +137,13 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
+    "NESTLE INDIA": {
+      "name": "Nestle India",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
     "STATE BANK OF INDIA": {
       "name": "State Bank of India",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "WAAREE": {
-      "name": "Waaree",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "ZYDUS": {
-      "name": "Zydus",
       "status": "unavailable",
       "error": "CMP unavailable"
     }
