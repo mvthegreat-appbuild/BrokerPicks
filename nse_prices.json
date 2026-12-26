@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:07:06.356438+00:00",
+  "updated": "2026-12-26T09:45:40.947623+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -132,10 +132,17 @@
       "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
-    "LARSEN & TOUBRO": {
-      "name": "Larsen & Toubro",
-      "status": "unavailable",
-      "error": "CMP unavailable"
+    "MOTHERSON": {
+      "name": "Motherson",
+      "cmp": 0.0,
+      "change": 0.0,
+      "change_percent": 0.0,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 0,
+      "timestamp": "2026-12-24 16:00:28",
+      "status": "success"
     },
     "NESTLE INDIA": {
       "name": "Nestle India",
