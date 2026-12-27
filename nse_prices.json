@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-27T16:04:59.333039+00:00",
+  "updated": "2026-12-27T20:33:45.036906+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
     "ADANI POWER": {
       "name": "Adani Power",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
+    "ASHOK LEYLAND": {
+      "name": "Ashok Leyland",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
@@ -52,11 +57,6 @@
       "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
-    "DR REDDY'S": {
-      "name": "Dr Reddy's",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "EXIDE": {
       "name": "Exide",
       "status": "unavailable",
@@ -71,18 +71,6 @@
       "high": null,
       "low": null,
       "volume": 3651653,
-      "timestamp": "2026-12-24 16:00:28",
-      "status": "success"
-    },
-    "GRASIM": {
-      "name": "Grasim",
-      "cmp": 3123.4,
-      "change": 20.4,
-      "change_percent": 0.66,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 752209,
       "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
@@ -120,6 +108,11 @@
       "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
+    "JINDAL STEEL": {
+      "name": "Jindal Steel",
+      "status": "unavailable",
+      "error": "CMP unavailable"
+    },
     "KAYNES": {
       "name": "Kaynes",
       "cmp": 2709.0,
@@ -134,23 +127,18 @@
     },
     "MOTHERSON": {
       "name": "Motherson",
-      "cmp": 164.0,
-      "change": -1.6,
-      "change_percent": -0.97,
+      "cmp": 0.0,
+      "change": 0.0,
+      "change_percent": 0.0,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 4835934,
+      "volume": 0,
       "timestamp": "2026-12-24 16:00:28",
       "status": "success"
     },
-    "NESTLE INDIA": {
-      "name": "Nestle India",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
-    "STATE BANK OF INDIA": {
-      "name": "State Bank of India",
+    "RELIANCE INDUSTRIES": {
+      "name": "Reliance Industries",
       "status": "unavailable",
       "error": "CMP unavailable"
     }
