@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:43:06.762046+00:00",
+  "updated": "2026-12-29T15:57:41.815440+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -20,14 +20,14 @@
     },
     "BAJFINANCE": {
       "name": "Bajaj Finance",
-      "cmp": 1088.1,
-      "change": -1.8,
-      "change_percent": -0.17,
+      "cmp": 1090.3,
+      "change": 0.6,
+      "change_percent": 0.06,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1422061,
-      "timestamp": "2026-12-29 13:11:32",
+      "volume": 3003277,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
     },
     "BHARAT FORGE": {
@@ -35,50 +35,45 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "CHOLAMANDALAM": {
-      "name": "Cholamandalam",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "DIXON": {
       "name": "Dixon",
-      "cmp": 12198.0,
-      "change": -126.0,
-      "change_percent": -1.02,
+      "cmp": 12120.0,
+      "change": -205.0,
+      "change_percent": -1.66,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 167489,
-      "timestamp": "2026-12-29 13:12:27",
+      "volume": 270756,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
     },
-    "ETERNAL (ZOMATO)": {
-      "name": "Eternal (Zomato)",
+    "HDFC BANK": {
+      "name": "HDFC Bank",
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "GAIL": {
-      "name": "GAIL",
-      "cmp": 178.82,
-      "change": -2.36,
-      "change_percent": -1.3,
+    "HAVELLS": {
+      "name": "Havells",
+      "cmp": 1029.7,
+      "change": -2.3,
+      "change_percent": -0.22,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1818916,
-      "timestamp": "2026-12-29 13:11:32",
+      "volume": 248236,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
     },
     "HAL": {
       "name": "Hindustan Aeronautics",
-      "cmp": 5455.5,
-      "change": -189.0,
-      "change_percent": -3.35,
+      "cmp": 5452.0,
+      "change": -193.0,
+      "change_percent": -3.42,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 1113194,
-      "timestamp": "2026-12-29 13:12:27",
+      "volume": 1545837,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
     },
     "HINDUSTAN UNILEVER": {
@@ -88,38 +83,43 @@
     },
     "INDIGO": {
       "name": "IndiGo",
-      "cmp": 5323.0,
-      "change": 30.0,
-      "change_percent": 0.57,
+      "cmp": 5300.0,
+      "change": 7.0,
+      "change_percent": 0.13,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 577374,
-      "timestamp": "2026-12-29 13:12:27",
+      "volume": 1135573,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
+    },
+    "INDUSIND BANK": {
+      "name": "IndusInd Bank",
+      "status": "unavailable",
+      "error": "CMP unavailable"
     },
     "KAYNES": {
       "name": "Kaynes",
-      "cmp": 2661.0,
-      "change": -66.0,
-      "change_percent": -2.42,
+      "cmp": 2584.9,
+      "change": -139.1,
+      "change_percent": -5.11,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 483178,
-      "timestamp": "2026-12-29 13:11:32",
+      "volume": 1359067,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
     },
     "MOTHERSON": {
       "name": "Motherson",
-      "cmp": 166.72,
-      "change": 0.58,
-      "change_percent": 0.35,
+      "cmp": 166.5,
+      "change": 0.38,
+      "change_percent": 0.23,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 13614790,
-      "timestamp": "2026-12-29 13:12:27",
+      "volume": 18108909,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
     },
     "RELIANCE INDUSTRIES": {
@@ -127,16 +127,16 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "SWIGGY": {
-      "name": "Swiggy",
-      "cmp": 209.64,
-      "change": -1.39,
-      "change_percent": -0.66,
+    "TITAN": {
+      "name": "Titan",
+      "cmp": 4772.0,
+      "change": -19.9,
+      "change_percent": -0.42,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 10269322,
-      "timestamp": "2026-12-29 13:13:27",
+      "volume": 418832,
+      "timestamp": "2026-12-29 16:00:27",
       "status": "success"
     }
   }
