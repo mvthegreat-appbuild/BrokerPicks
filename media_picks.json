@@ -1,31 +1,110 @@
 {
-  "updated": "2026-12-29T02:02:05.247940+00:00",
+  "updated": "2026-12-29T09:49:54.797573+00:00",
   "sources": [
     "Moneycontrol"
   ],
   "source_counts": {
-    "Moneycontrol": 0
+    "Moneycontrol": 5
   },
   "collection_window_days": 10,
-  "errors": {
-    "site:moneycontrol.com \"positional call\"": "HTTP Error 429: Too Many Requests"
-  },
+  "errors": {},
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 14,
-    "decoded_moneycontrol_urls": 8,
-    "unresolved_google_links": 6,
+    "rss_unique_recent_articles": 21,
+    "decoded_moneycontrol_urls": 21,
+    "unresolved_google_links": 0,
     "article_fetch_failures": 0,
-    "excluded_rss_old": 93,
+    "excluded_rss_old": 89,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
-    "excluded_original_undated": 1,
+    "excluded_original_undated": 2,
     "excluded_original_future": 0,
-    "confirmed_recommendations": 0,
+    "confirmed_recommendations": 5,
     "unverified_trade_candidates": 0,
-    "explicit_stock_sections_detected": 0
+    "explicit_stock_sections_detected": 5
   },
-  "items": [],
+  "items": [
+    {
+      "source": "Moneycontrol",
+      "stock": "State Bank of India",
+      "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com",
+      "published_at": "2026-12-28T03:07:06+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
+      "entry": "1092",
+      "target": "1145",
+      "stop_loss": "1060",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Trent",
+      "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com",
+      "published_at": "2026-12-28T03:07:06+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
+      "entry": "3211",
+      "target": "3465",
+      "stop_loss": "3130",
+      "holding_period": "s, while the RSI remains positively positioned, further rein",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Tata Steel",
+      "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com",
+      "published_at": "2026-12-28T03:07:06+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
+      "entry": "158.41",
+      "target": "9",
+      "stop_loss": "3, 9",
+      "holding_period": "s reflect the strength of the prevailing trend",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "State Bank of India",
+      "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com",
+      "published_at": "2026-12-23T02:56:36+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+      "entry": "1086.2",
+      "target": "1145",
+      "stop_loss": "1050",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    },
+    {
+      "source": "Moneycontrol",
+      "stock": "Larsen & Toubro",
+      "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com",
+      "published_at": "2026-12-23T02:56:36+00:00",
+      "article_url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+      "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+      "entry": "4709.8",
+      "target": "5120",
+      "stop_loss": "4550, 5120",
+      "holding_period": "",
+      "recommendation_status": "Confirmed recommendation - verify before trading",
+      "section_verified": true,
+      "date_verified": true,
+      "extraction_note": "Original Moneycontrol publication date verified within 10 days. Stock is accepted only from an explicit stock heading containing CMP; values are extracted only from that stock's section. Confirmed records require Strategy, CMP/entry, target and stop-loss. Missing values are never estimated."
+    }
+  ],
   "watchlist_items": []
 }
