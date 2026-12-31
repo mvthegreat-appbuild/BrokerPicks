@@ -1,13 +1,8 @@
 {
-  "updated": "2026-12-31T03:07:59.733341+00:00",
+  "updated": "2026-12-31T10:38:54.701537+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
-    "ADANI POWER": {
-      "name": "Adani Power",
-      "status": "unavailable",
-      "error": "CMP unavailable"
-    },
     "ASHOK LEYLAND": {
       "name": "Ashok Leyland",
       "status": "unavailable",
@@ -15,32 +10,27 @@
     },
     "BHEL": {
       "name": "BHEL",
-      "cmp": 426.0,
-      "change": -28.0,
-      "change_percent": -6.17,
+      "cmp": 443.25,
+      "change": 17.25,
+      "change_percent": 4.05,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 19789968,
-      "timestamp": "2026-12-30 16:00:27",
+      "volume": 9638620,
+      "timestamp": "2026-12-31 16:00:28",
       "status": "success"
     },
-    "BAJFINANCE": {
-      "name": "Bajaj Finance",
-      "cmp": 1115.4,
-      "change": 25.1,
-      "change_percent": 2.3,
+    "DIXON": {
+      "name": "Dixon",
+      "cmp": 11699.0,
+      "change": 299.0,
+      "change_percent": 2.62,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 13394283,
-      "timestamp": "2026-12-30 16:00:27",
+      "volume": 588841,
+      "timestamp": "2026-12-31 16:00:28",
       "status": "success"
-    },
-    "ETERNAL (ZOMATO)": {
-      "name": "Eternal (Zomato)",
-      "status": "unavailable",
-      "error": "CMP unavailable"
     },
     "HDFC BANK": {
       "name": "HDFC Bank",
@@ -49,14 +39,14 @@
     },
     "HAVELLS": {
       "name": "Havells",
-      "cmp": 1015.0,
-      "change": -14.7,
-      "change_percent": -1.43,
+      "cmp": 1037.8,
+      "change": 22.8,
+      "change_percent": 2.25,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 290379,
-      "timestamp": "2026-12-30 16:00:27",
+      "volume": 695731,
+      "timestamp": "2026-12-31 16:00:28",
       "status": "success"
     },
     "HINDUSTAN UNILEVER": {
@@ -64,16 +54,28 @@
       "status": "unavailable",
       "error": "CMP unavailable"
     },
-    "INDIGO": {
-      "name": "IndiGo",
-      "cmp": 5363.0,
-      "change": 63.0,
-      "change_percent": 1.19,
+    "ICICIBANK": {
+      "name": "ICICI Bank",
+      "cmp": 1623.8,
+      "change": 11.8,
+      "change_percent": 0.73,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 983624,
-      "timestamp": "2026-12-30 16:00:27",
+      "volume": 10380805,
+      "timestamp": "2026-12-31 16:00:28",
+      "status": "success"
+    },
+    "INDIGO": {
+      "name": "IndiGo",
+      "cmp": 5385.0,
+      "change": 22.0,
+      "change_percent": 0.41,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 433899,
+      "timestamp": "2026-12-31 16:00:28",
       "status": "success"
     },
     "INDUSIND BANK": {
@@ -83,14 +85,14 @@
     },
     "MOTHERSON": {
       "name": "Motherson",
-      "cmp": 165.24,
-      "change": -1.26,
-      "change_percent": -0.76,
+      "cmp": 164.46,
+      "change": -0.78,
+      "change_percent": -0.47,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 8120111,
-      "timestamp": "2026-12-30 16:00:27",
+      "volume": 6511007,
+      "timestamp": "2026-12-31 16:00:28",
       "status": "success"
     },
     "RELIANCE INDUSTRIES": {
@@ -105,27 +107,32 @@
     },
     "SWIGGY": {
       "name": "Swiggy",
-      "cmp": 202.46,
-      "change": -5.14,
-      "change_percent": -2.48,
+      "cmp": 202.0,
+      "change": -0.46,
+      "change_percent": -0.23,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 36299303,
-      "timestamp": "2026-12-30 16:00:27",
+      "volume": 41933364,
+      "timestamp": "2026-12-31 16:00:28",
       "status": "success"
     },
     "TITAN": {
       "name": "Titan",
-      "cmp": 4795.2,
-      "change": 23.2,
-      "change_percent": 0.49,
+      "cmp": 4721.0,
+      "change": -74.2,
+      "change_percent": -1.55,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 805286,
-      "timestamp": "2026-12-30 16:00:27",
+      "volume": 521102,
+      "timestamp": "2026-12-31 16:00:28",
       "status": "success"
+    },
+    "WAAREE": {
+      "name": "Waaree",
+      "status": "unavailable",
+      "error": "CMP unavailable"
     }
   }
 }
