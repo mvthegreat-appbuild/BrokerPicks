@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:36:54.711297+00:00",
+  "updated": "2026-12-31T00:16:24.306758+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -8,32 +8,33 @@
   },
   "collection_window_days": 10,
   "errors": {
+    "site:moneycontrol.com \"swing trading\"": "HTTP Error 429: Too Many Requests",
+    "site:moneycontrol.com \"positional trade\"": "HTTP Error 429: Too Many Requests",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
+    "https://www.moneycontrol.com/author/manisha-lal-khandpur-news/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/banks/recalling-2026-a-year-of-bank-frauds-puts-branch-level-controls-under-scrutiny-14112864.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/author/priyanjali-ghose-Puloma/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-30-top-15-things-to-know-before-the-opening-bell-14113312.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-falls-350-pts-from-day-s-high-nifty-near-25-300-3-key-reasons-behind-market-decline-14112872.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-rises-700-pts-nifty-above-25-450-easing-crude-prices-among-key-factors-behind-market-gain-14113486.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/nifty-may-retest-24-700-breakout-zone-if-key-support-of-25-000-is-breached-analysts-say-14113934.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/sensex-falls-450-pts-from-day-s-high-nifty-below-25-350-3-key-reasons-behind-market-paring-gains-14113579.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/banks/bank-hacks-data-leaks-and-rs-92-crore-fraud-how-cyberattacks-hit-india-s-lenders-in-2026-14110722.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/sensex-rises-300-pts-from-day-s-low-nifty-near-25-400-positive-global-cues-among-key-factors-behind-market-turning-green-14112803.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trading-plan-will-nifty-50-reclaim-25-400-bank-nifty-defend-63-200-on-f-o-expiry-day-14112746.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-bank-nifty-stage-a-rebound-on-the-first-day-of-the-january-f-o-series-14113407.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
     "https://www.moneycontrol.com/news/business/markets/foreign-cap-isn-t-psu-banks-problem-returns-are-14112972.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-30-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14113443.html/amp": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/indian-indices/-113.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
+    "https://www.moneycontrol.com/indian-indices/s&p-bse-shariah-50-37.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 18,
-    "decoded_moneycontrol_urls": 18,
+    "rss_unique_recent_articles": 17,
+    "decoded_moneycontrol_urls": 17,
     "unresolved_google_links": 0,
-    "article_fetch_failures": 18,
-    "excluded_rss_old": 91,
+    "article_fetch_failures": 17,
+    "excluded_rss_old": 53,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
