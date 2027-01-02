@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:56:09.947441+00:00",
+  "updated": "2027-01-02T04:49:14.128049+00:00",
   "sources": [
     "Moneycontrol"
   ],
@@ -8,30 +8,20 @@
   },
   "collection_window_days": 10,
   "errors": {
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/banks/recalling-2026-a-year-of-bank-frauds-puts-branch-level-controls-under-scrutiny-14112864.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/author/manisha-lal-khandpur-news/": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-30-top-15-things-to-know-before-the-opening-bell-14113312.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/nifty-may-retest-24-700-breakout-zone-if-key-support-of-25-000-is-breached-analysts-say-14113934.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-31-top-15-things-to-know-before-the-opening-bell-14114105.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/sensex-rises-300-pts-from-day-s-low-nifty-near-25-400-positive-global-cues-among-key-factors-behind-market-turning-green-14112803.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/trade-setup-for-january-1-top-15-things-to-know-before-the-opening-bell-14114751.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/sensex-falls-450-pts-from-day-s-high-nifty-below-25-350-3-key-reasons-behind-market-paring-gains-14113579.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/markets/foreign-cap-isn-t-psu-banks-problem-returns-are-14112972.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/fmcg-firms-push-ceos-for-faster-growth-as-competition-intensifies-14114336.html": "Article fetch/date verification failed: HTTP Error 403: Forbidden",
-    "https://www.moneycontrol.com/news/business/atf-price-cut-by-rs-19-68-per-litre-no-change-in-lpg-rates-14114805.html/amp": "Article fetch/date verification failed: HTTP Error 403: Forbidden"
+    "site:moneycontrol.com \"Trade Spotlight\"": "HTTP Error 503: Service Unavailable",
+    "site:moneycontrol.com \"swing trade\"": "HTTP Error 503: Service Unavailable",
+    "site:moneycontrol.com \"swing trading\"": "HTTP Error 503: Service Unavailable",
+    "site:moneycontrol.com \"positional trade\"": "HTTP Error 503: Service Unavailable",
+    "site:moneycontrol.com \"positional call\"": "HTTP Error 503: Service Unavailable",
+    "site:moneycontrol.com \"short-term trade\"": "HTTP Error 503: Service Unavailable"
   },
   "method_note": "Moneycontrol-only strict collector. Google News RSS is used for discovery only. Every article must have a publication date verified from the original Moneycontrol page and be within the rolling last 10 days. A stock is accepted only from an explicit stock heading containing CMP; related stories, navigation, chart labels and arbitrary article mentions are not treated as picks. Confirmed items require Strategy, CMP/entry, target and stop-loss from the same stock section. Incomplete stock sections are stored separately in watchlist_items. Old, undated and future-dated pages are excluded. Missing values are never invented. This is automated extraction, not investment advice.",
   "diagnostics": {
-    "rss_unique_recent_articles": 16,
-    "decoded_moneycontrol_urls": 16,
+    "rss_unique_recent_articles": 0,
+    "decoded_moneycontrol_urls": 0,
     "unresolved_google_links": 0,
-    "article_fetch_failures": 16,
-    "excluded_rss_old": 92,
+    "article_fetch_failures": 0,
+    "excluded_rss_old": 0,
     "excluded_rss_undated": 0,
     "excluded_rss_future": 0,
     "excluded_original_old": 0,
