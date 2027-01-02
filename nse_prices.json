@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:15:26.645185+00:00",
+  "updated": "2027-01-02T00:44:42.910861+00:00",
   "source": "NSE CM Market MCP",
   "delay_note": "NSE data may be delayed. Informational use only.",
   "stocks": {
@@ -85,13 +85,13 @@
     },
     "MOTHERSON": {
       "name": "Motherson",
-      "cmp": 163.3,
-      "change": -1.16,
-      "change_percent": -0.71,
+      "cmp": 0.0,
+      "change": 0.0,
+      "change_percent": 0.0,
       "open": null,
       "high": null,
       "low": null,
-      "volume": 5908456,
+      "volume": 0,
       "timestamp": "2027-01-01 16:00:28",
       "status": "success"
     },
